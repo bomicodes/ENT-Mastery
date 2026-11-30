@@ -28,6 +28,36 @@
     if(parts.length < 2) return [piece];
     return parts.map(function(p,i){return i < parts.length-1 ? p.replace(/[.;]?$/,';') : p;});
   }
+  // v101: inline source tags such as "(Cummings 7e, Ch 139, p 2107)" or "(Haugen et al., Thyroid 2016)" are
+  // lifted out of the bullets and listed in a collapsed "Sources" drop-down under the section.
+  var BOOK = /^(Cummings|Pasha|Bluestone(?: & Stool)?|K\.?\s?J\.? Lee|Flint|Bailey|Johnson|Operative Techniques in Laryngology|Laryngology|Sinus Atlas|Atlas of Endoscopic Sinus and Skull Base Surgery|H&N Surgery Atlas|H&N Atlas|Head and Neck Surgery Atlas)(\s+\d+e\b|\s+(19|20)\d\d\b|\s*,|\s*Ch\b|\s*$)/;
+  var CH_ONLY = /^Ch\s+\d+\b/;
+  var CITE_WORDS = {et:1, al:1, p:1, pp:1, ch:1, and:1, e:1, de:1, van:1, von:1, der:1, 'in':1, reaffirmed:1, update:1, consensus:1, guideline:1, criteria:1};
+  function isCite(part){
+    part = part.trim();
+    if(BOOK.test(part) || CH_ONLY.test(part)) return true;
+    var t = part.replace(/"[^"]*"|“[^”]*”/g, '');
+    var words = t.match(/[A-Za-zÀ-ž][A-Za-zÀ-ž'’\-]*/g) || [];
+    for(var i = 0; i < words.length; i++){
+      var w = words[i]; if(w[0] !== w[0].toUpperCase() && !CITE_WORDS[w.toLowerCase()]) return false;
+    }
+    return /\b(19|20)\d\d\b/.test(t) && /^[A-Z]/.test(part);
+  }
+  var PAREN = /\s*\((?:[^()]|\([^()]*\))*\)/g;
+  function extractCites(text){
+    var cites = [];
+    var out = text.replace(PAREN, function(raw){
+      var lead = raw.match(/^\s*/)[0], inner = raw.trim().slice(1, -1);
+      var parts = inner.split(/;\s+|\s+\/\s+/), keep = [], found = [];
+      parts.forEach(function(p){ (isCite(p) ? found : keep).push(p.trim()); });
+      if(!found.length) return raw;
+      cites = cites.concat(found);
+      return keep.length ? lead + '(' + keep.join('; ') + ')' : '';
+    });
+    out = out.replace(/[ \t]+([.,;:])/g, '$1').replace(/([.,;:])\1+/g, '$1').replace(/[ \t]{2,}/g, ' ').replace(/(^|\n)[ \t]+/g, '$1');
+    return {text: out, cites: cites};
+  }
+  window.extractTopicCites = extractCites;
   function sentences(text){
     var out = [];
     text.split(/\n\s*\n/).forEach(function(para){
@@ -50,10 +80,28 @@
     (root || document).querySelectorAll('.tt-source').forEach(function(src){
       if(src.dataset.done) return; src.dataset.done = '1';
       var list = src.nextElementSibling; if(!list || !list.classList.contains('tt-list')) return;
-      var text = normalizeBoldBoundary((src.textContent || '').trim()); if(!text) return;
+      var ex = extractCites((src.textContent || '').trim());
+      var text = normalizeBoldBoundary(ex.text.trim()); if(!text) return;
+      // keep initials such as "K.J. Lee" or "et al." from being read as sentence ends
+      text = text.replace(/\b([A-Z])\.([A-Z])\.(?=\s)/g, '$1\uE000$2\uE000').replace(/\bet al\.(?=\s+[a-z(,])/g, 'et al\uE000');
       sentences(text).flatMap(splitLongClause).forEach(function(piece){
+        piece = piece.replace(/\uE000/g, '.');
+        if(!/[A-Za-z0-9]/.test(piece)) return;
         var li = document.createElement('li'); li.innerHTML = mdInline(piece); list.appendChild(li);
       });
+      // "Ch 173, p 2609" right after "Cummings 7e, Ch 172, ..." is from the same book
+      var lastBook = '';
+      ex.cites = ex.cites.map(function(c){
+        var m = c.match(BOOK); if(m){ lastBook = c.slice(0, c.search(/,?\s*Ch\b|,|$/)).trim(); return c; }
+        return (CH_ONLY.test(c) && lastBook) ? lastBook + ', ' + c : c;
+      });
+      var seen = {}, uniq = ex.cites.filter(function(c){ var k = c.replace(/\s+/g, ' ').toLowerCase(); if(seen[k]) return false; seen[k] = 1; return true; });
+      if(uniq.length){
+        var det = document.createElement('details'); det.className = 'tt-cites';
+        det.innerHTML = '<summary>Sources <span class="tt-cites-n">' + uniq.length + '</span></summary><ul>' +
+          uniq.map(function(c){ return '<li>' + esc(c) + '</li>'; }).join('') + '</ul>';
+        list.parentNode.insertBefore(det, list.nextSibling);
+      }
     });
   };
   document.addEventListener('DOMContentLoaded', function(){ window.structureTopicText(document); });
