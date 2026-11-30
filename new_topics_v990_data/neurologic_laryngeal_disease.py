@@ -48,7 +48,7 @@ TOPIC = {
     "**History and full cranial nerve exam**: look for fasciculations, ptosis, tremor, ataxia, emotional lability and cognitive change (Cummings 7e, Ch 56).",
     "**Laryngoscopy**: assess fold mobility, bowing, tremor, myoclonus and pooling, with stroboscopy for closure (Cummings 7e, Ch 56).",
     "**Swallow study**: FEES or modified barium swallow defines aspiration risk and guides diet in bulbar disease (Cummings 7e, Ch 57).",
-    "**Myasthenia testing**: acetylcholine-receptor antibodies (and MuSK if negative), repetitive nerve stimulation or single-fiber EMG, and chest imaging for thymoma. Edrophonium testing appears in the book but is now rarely used (Cummings 7e, Ch 57).",
+    "**Myasthenia testing**: acetylcholine-receptor antibodies (and MuSK if negative), repetitive nerve stimulation or single-fiber EMG, and chest imaging for thymoma. Edrophonium testing appears in Cummings but is now rarely used (Cummings 7e, Ch 57).",
     "**LEMG**: separates neuropathy from myopathy and junction disorders, and fatiguing recruitment suggests myasthenia (Cummings 7e, Ch 56).",
     "**MRI brain and brainstem**: for central signs, myoclonus (look for inferior olive hypertrophy) and unexplained paralysis with other cranial nerve findings (Cummings 7e, Ch 57)."
   ]),

@@ -32,7 +32,7 @@
  {
   "topic": "Epistaxis",
   "field": "manage",
-  "text": "**Posterior packing specifics**: A posterior pack (gauze, Foley, or a double-balloon catheter) must be backed by a formal anterior pack to make a closed, tamponaded space. It stays in for about 2-4 days, and anterior packs for 2-5 days. Because of airway and hypoxia risk, posterior packing needs inpatient monitoring (ICU if bilateral). Other risks are alar pressure necrosis, eustachian tube dysfunction, sinusitis and toxic shock syndrome. For volume replacement, the book's rule of thumb is about 300 mL of crystalloid for every 100 mL of blood lost. (Pasha 6e, Ch 1, p 31-33)"
+  "text": "**Posterior packing specifics**: A posterior pack (gauze, Foley, or a double-balloon catheter) must be backed by a formal anterior pack to make a closed, tamponaded space. It stays in for about 2-4 days, and anterior packs for 2-5 days. Because of airway and hypoxia risk, posterior packing needs inpatient monitoring (ICU if bilateral). Other risks are alar pressure necrosis, eustachian tube dysfunction, sinusitis and toxic shock syndrome. For volume replacement, Pasha's rule of thumb is about 300 mL of crystalloid for every 100 mL of blood lost. (Pasha 6e, Ch 1, p 31-33)"
  },
  {
   "topic": "Epistaxis",
@@ -1707,7 +1707,7 @@
  {
   "topic": "Pediatric Hearing Loss Workup",
   "field": "recognize",
-  "text": "**Risk factors and late-onset surveillance**: risk indicators include TORCH infection, bacterial meningitis, family history, craniofacial anomalies, birth weight under 1500 g, hyperbilirubinemia needing exchange, Apgar under 4 at 1 minute or under 6 at 5 minutes, prolonged NICU stay, ECMO, mechanical ventilation and ototoxic drugs. A child who passed the newborn screen but has a risk factor still needs a diagnostic audiologic evaluation, by about 24–30 months in this source (JCIH 2019 sets risk-specific earlier timing). About 20% of congenitally deaf children have an imaging anomaly, and up to 50% of those with unilateral loss. ECG screening targets Jervell and Lange-Nielsen and Refsum disease. (Pasha 6e, Ch 9, pp 580–582)"
+  "text": "**Risk factors and late-onset surveillance**: risk indicators include TORCH infection, bacterial meningitis, family history, craniofacial anomalies, birth weight under 1500 g, hyperbilirubinemia needing exchange, Apgar under 4 at 1 minute or under 6 at 5 minutes, prolonged NICU stay, ECMO, mechanical ventilation and ototoxic drugs. A child who passed the newborn screen but has a risk factor still needs a diagnostic audiologic evaluation, by about 24–30 months in Pasha (JCIH 2019 sets risk-specific earlier timing). About 20% of congenitally deaf children have an imaging anomaly, and up to 50% of those with unilateral loss. ECG screening targets Jervell and Lange-Nielsen and Refsum disease. (Pasha 6e, Ch 9, pp 580–582)"
  },
  {
   "topic": "Congenital Hearing Loss Genetics",
@@ -1842,7 +1842,7 @@
  {
   "topic": "Hemostasis / Coagulopathy / Antithrombotic Management in ENT",
   "field": "recognize",
-  "text": "**Factor XIII deficiency, the normal-labs bleeder**: PT and aPTT are normal because they end before cross-linking, so the diagnosis needs a specific factor XIII assay. Clues are delayed bleeding after surgery or trauma, delayed bleeding from the umbilical stump, and intracranial hemorrhage after minor trauma. The book treats with cryoprecipitate or FFP, but factor XIII concentrate (plasma-derived or recombinant) is now preferred, with cryoprecipitate or FFP only when concentrate is unavailable. The long half-life (11–14 days) and low target level (>5%) make prophylaxis practical. (Bluestone & Stool 5e, Ch \"Pediatric Hematology: The Coagulation System and Associated Disorders\", p 163)"
+  "text": "**Factor XIII deficiency, the normal-labs bleeder**: PT and aPTT are normal because they end before cross-linking, so the diagnosis needs a specific factor XIII assay. Clues are delayed bleeding after surgery or trauma, delayed bleeding from the umbilical stump, and intracranial hemorrhage after minor trauma. Bluestone & Stool treats with cryoprecipitate or FFP, but factor XIII concentrate (plasma-derived or recombinant) is now preferred, with cryoprecipitate or FFP only when concentrate is unavailable. The long half-life (11–14 days) and low target level (>5%) make prophylaxis practical. (Bluestone & Stool 5e, Ch \"Pediatric Hematology: The Coagulation System and Associated Disorders\", p 163)"
  },
  {
   "topic": "Hemostasis / Coagulopathy / Antithrombotic Management in ENT",
@@ -1982,7 +1982,7 @@
  {
   "topic": "CF / Primary Ciliary Dyskinesia Sinonasal Disease",
   "field": "workup",
-  "text": "**CF diagnostics and numbers**: CF is autosomal recessive. About 1 in 25 white individuals are carriers, incidence is about 1 in 3,000, and ΔF508 is by far the most common variant. US newborn screening measures immunoreactive trypsinogen, with or without CFTR variant testing (sensitivity and specificity near 99%), followed by a confirmatory sweat chloride test by pilocarpine iontophoresis. A level of 60 mmol/L or higher is diagnostic. The book calls values below 40 normal and 40–60 borderline, and says infants under 6 months above 30 remain at risk. Current CF Foundation criteria call ≤29 unlikely and 30–59 intermediate. Nasal potential difference testing is a specialized adjunct. (Bluestone & Stool 5e, Ch \"Pediatric Pulmonology\", p 227)"
+  "text": "**CF diagnostics and numbers**: CF is autosomal recessive. About 1 in 25 white individuals are carriers, incidence is about 1 in 3,000, and ΔF508 is by far the most common variant. US newborn screening measures immunoreactive trypsinogen, with or without CFTR variant testing (sensitivity and specificity near 99%), followed by a confirmatory sweat chloride test by pilocarpine iontophoresis. A level of 60 mmol/L or higher is diagnostic. Bluestone & Stool calls values below 40 normal and 40–60 borderline, and says infants under 6 months above 30 remain at risk. Current CF Foundation criteria call ≤29 unlikely and 30–59 intermediate. Nasal potential difference testing is a specialized adjunct. (Bluestone & Stool 5e, Ch \"Pediatric Pulmonology\", p 227)"
  },
  {
   "topic": "CF / Primary Ciliary Dyskinesia Sinonasal Disease",
@@ -2067,7 +2067,7 @@
  {
   "topic": "Congenital Hearing Loss Genetics",
   "field": "workup",
-  "text": "**Classic testing sequence taught by this text**: screen GJB2 first (if biallelic, no further testing needed); if CT/MRI shows EVA or incomplete partition, test SLC26A4 (Pendred/DFNB4); consider Usher genes next in severe-to-profound congenital loss (3-6% of such children, second to GJB2 among congenitally deaf CI users). Order MRI for suspected NF2, progressive loss or retrocochlear audiology. Up to 30% have no cause after history and examination. Modern practice replaces serial single-gene testing with comprehensive panels, but the phenotype logic still applies. (Bluestone & Stool 5e, Ch \"Genetic Hearing Loss and Inner Ear Diseases\", p 490)"
+  "text": "**Classic testing sequence taught by Bluestone & Stool**: screen GJB2 first (if biallelic, no further testing needed); if CT/MRI shows EVA or incomplete partition, test SLC26A4 (Pendred/DFNB4); consider Usher genes next in severe-to-profound congenital loss (3-6% of such children, second to GJB2 among congenitally deaf CI users). Order MRI for suspected NF2, progressive loss or retrocochlear audiology. Up to 30% have no cause after history and examination. Modern practice replaces serial single-gene testing with comprehensive panels, but the phenotype logic still applies. (Bluestone & Stool 5e, Ch \"Genetic Hearing Loss and Inner Ear Diseases\", p 490)"
  },
  {
   "topic": "Congenital Hearing Loss Genetics",
@@ -2177,12 +2177,12 @@
  {
   "topic": "Congenital Inner-Ear Malformations",
   "field": "physiology",
-  "text": "**Timing of cochlear coiling**: this text places one cochlear turn at week 7 and completion of the full ~2.5-2.75 turns by week 8, with the adult labyrinth recognizable by week 10; otic-capsule ossification begins about week 15 from 14 centers and is complete by week 23, and each part ossifies only after reaching adult size. Sources differ by a few weeks on coiling, so teach 'coiling complete by about 8-10 weeks.' (Bluestone & Stool 5e, Ch \"Embryology and Developmental Anatomy of the Ear\", p 263-265)"
+  "text": "**Timing of cochlear coiling**: Bluestone & Stool places one cochlear turn at week 7 and completion of the full ~2.5-2.75 turns by week 8, with the adult labyrinth recognizable by week 10; otic-capsule ossification begins about week 15 from 14 centers and is complete by week 23, and each part ossifies only after reaching adult size. Sources differ by a few weeks on coiling, so teach 'coiling complete by about 8-10 weeks.' (Bluestone & Stool 5e, Ch \"Embryology and Developmental Anatomy of the Ear\", p 263-265)"
  },
  {
   "topic": "Labyrinthitis / Infections of the Labyrinth",
   "field": "pathophysiology",
-  "text": "**Post-meningitic hearing loss numbers**: bacterial meningitis is the leading cause of acquired profound bilateral loss in children. Permanent loss follows 25-35% of pneumococcal versus 5-10% of H influenzae or meningococcal meningitis; low CSF glucose and ataxia/vestibular signs predict loss. Damage comes from the host inflammatory response, so prompt antibiotics with corticosteroids help prevent it. The book suggests audiology at 4-6 weeks so transient conductive loss can clear, but because labyrinthitis ossificans can develop within weeks, current practice is testing before or soon after discharge with urgent imaging if loss is found. (Bluestone & Stool 5e, Ch \"Genetic Hearing Loss and Inner Ear Diseases\", p 483-484)"
+  "text": "**Post-meningitic hearing loss numbers**: bacterial meningitis is the leading cause of acquired profound bilateral loss in children. Permanent loss follows 25-35% of pneumococcal versus 5-10% of H influenzae or meningococcal meningitis; low CSF glucose and ataxia/vestibular signs predict loss. Damage comes from the host inflammatory response, so prompt antibiotics with corticosteroids help prevent it. Bluestone & Stool suggests audiology at 4-6 weeks so transient conductive loss can clear, but because labyrinthitis ossificans can develop within weeks, current practice is testing before or soon after discharge with urgent imaging if loss is found. (Bluestone & Stool 5e, Ch \"Genetic Hearing Loss and Inner Ear Diseases\", p 483-484)"
  },
  {
   "topic": "Ototoxic / Noise-Induced Hearing Loss",
@@ -2242,7 +2242,7 @@
  {
   "topic": "Vestibular Schwannoma",
   "field": "recognize",
-  "text": "**NF2 classic criteria taught in this text**: bilateral vestibular schwannomas, or a first-degree relative with NF2 plus either a unilateral schwannoma before age 30 or two of meningioma, glioma, schwannoma, or juvenile posterior subcapsular lens opacity. Incidence ~1 in 40,000-90,000. Merlin gene on 22q12. Current practice uses the 2022 revised criteria for NF2-related schwannomatosis, which add molecular (NF2 variant) criteria. (Bluestone & Stool 5e, Ch \"Genetic Hearing Loss and Inner Ear Diseases\", p 477)"
+  "text": "**NF2 classic criteria taught in Bluestone & Stool**: bilateral vestibular schwannomas, or a first-degree relative with NF2 plus either a unilateral schwannoma before age 30 or two of meningioma, glioma, schwannoma, or juvenile posterior subcapsular lens opacity. Incidence ~1 in 40,000-90,000. Merlin gene on 22q12. Current practice uses the 2022 revised criteria for NF2-related schwannomatosis, which add molecular (NF2 variant) criteria. (Bluestone & Stool 5e, Ch \"Genetic Hearing Loss and Inner Ear Diseases\", p 477)"
  },
  {
   "topic": "Acute Mastoiditis / Petrous Apicitis",
@@ -2282,7 +2282,7 @@
  {
   "topic": "Nasal Anatomy for Endoscopy",
   "field": "localize",
-  "text": "**Keros depths**: Keros classified olfactory fossa depth as type I 1-3 mm, type II 4-7 mm, and type III 8-16 mm (the book prints 3-7 and 7-16 mm). Type III leaves a long, thin lateral lamella unbacked by frontal bone and is the most hazardous for skull-base injury. Also note a low posterior ethmoid height on CT. When it is present, keep posterior dissection inferior and medial. (Bluestone & Stool 5e, Ch \"Imaging of the Paranasal Sinuses in Pediatric Patients With Special Considerations for Endoscopic Sinus Surgery\", p 958)"
+  "text": "**Keros depths**: Keros classified olfactory fossa depth as type I 1-3 mm, type II 4-7 mm, and type III 8-16 mm (Bluestone & Stool prints 3-7 and 7-16 mm). Type III leaves a long, thin lateral lamella unbacked by frontal bone and is the most hazardous for skull-base injury. Also note a low posterior ethmoid height on CT. When it is present, keep posterior dissection inferior and medial. (Bluestone & Stool 5e, Ch \"Imaging of the Paranasal Sinuses in Pediatric Patients With Special Considerations for Endoscopic Sinus Surgery\", p 958)"
  },
  {
   "topic": "Endoscopic Maxillary Antrostomy",
@@ -2352,7 +2352,7 @@
  {
   "topic": "Choanal Atresia",
   "field": "recognize",
-  "text": "**CHARGE specifics**: choanal atresia is found in 7-56% of CHARGE patients. CHARGE children are more likely to have bilateral disease (unilateral in only 36% versus 81% of non-CHARGE children), have airway obstruction beyond the choanae (tracheostomy needed in 14-30%), and have higher revision rates (~36%). The book's classic diagnosis is 3 or more cardinal features, excluding growth retardation; current practice adds CHD7 testing and major/minor criteria. (Bluestone & Stool 5e, Ch \"Congenital Malformations of the Nose and Paranasal Sinuses\", p 1029)"
+  "text": "**CHARGE specifics**: choanal atresia is found in 7-56% of CHARGE patients. CHARGE children are more likely to have bilateral disease (unilateral in only 36% versus 81% of non-CHARGE children), have airway obstruction beyond the choanae (tracheostomy needed in 14-30%), and have higher revision rates (~36%). Bluestone & Stool's classic diagnosis is 3 or more cardinal features, excluding growth retardation; current practice adds CHD7 testing and major/minor criteria. (Bluestone & Stool 5e, Ch \"Congenital Malformations of the Nose and Paranasal Sinuses\", p 1029)"
  },
  {
   "topic": "Choanal Atresia",
@@ -2367,7 +2367,7 @@
  {
   "topic": "Pediatric Reflux / Eosinophilic Esophagitis",
   "field": "recognize",
-  "text": "**Reflux and pediatric sinonasal disease**: in older series, treating reflux in children with CRS improved sinonasal symptoms in ~79-89%. Neonatal nasal obstruction or rhinorrhea with mucosal edema may reflect nasopharyngeal regurgitation of feeds. The book suggests reflux evaluation before ESS in refractory pediatric CRS (lower-level evidence). (Bluestone & Stool 5e, Ch \"Nasal Obstruction and Rhinorrhea\", p 970) (Bluestone & Stool 5e, Ch \"Nasal Obstruction and Rhinorrhea\", p 976)"
+  "text": "**Reflux and pediatric sinonasal disease**: in older series, treating reflux in children with CRS improved sinonasal symptoms in ~79-89%. Neonatal nasal obstruction or rhinorrhea with mucosal edema may reflect nasopharyngeal regurgitation of feeds. Bluestone & Stool suggests reflux evaluation before ESS in refractory pediatric CRS (lower-level evidence). (Bluestone & Stool 5e, Ch \"Nasal Obstruction and Rhinorrhea\", p 970) (Bluestone & Stool 5e, Ch \"Nasal Obstruction and Rhinorrhea\", p 976)"
  },
  {
   "topic": "Epistaxis",
@@ -2392,12 +2392,12 @@
  {
   "topic": "Facial Pain / Headache vs Rhinogenic Disease",
   "field": "workup",
-  "text": "**ICHD criteria in children**: pediatric migraine allows attacks of 2-72 hours under current ICHD-3 (the book cites the older 1-72 hours, versus 4-72 in adults), may be bilateral, and photophobia/phonophobia may be inferred from behavior. Episodic tension-type headache needs at least 10 attacks that are bilateral, pressing and not worsened by activity, without nausea. Cluster headache involves unilateral orbital pain with ipsilateral autonomic signs (lacrimation, rhinorrhea, ptosis/miosis). The American Academy of Neurology recommends neuroimaging for recurrent pediatric headache when the neurologic exam is abnormal. (Bluestone & Stool 5e, Ch \"Pediatric Headaches\", p 989) (Bluestone & Stool 5e, Ch \"Pediatric Headaches\", p 990)"
+  "text": "**ICHD criteria in children**: pediatric migraine allows attacks of 2-72 hours under current ICHD-3 (Bluestone & Stool cites the older 1-72 hours, versus 4-72 in adults), may be bilateral, and photophobia/phonophobia may be inferred from behavior. Episodic tension-type headache needs at least 10 attacks that are bilateral, pressing and not worsened by activity, without nausea. Cluster headache involves unilateral orbital pain with ipsilateral autonomic signs (lacrimation, rhinorrhea, ptosis/miosis). The American Academy of Neurology recommends neuroimaging for recurrent pediatric headache when the neurologic exam is abnormal. (Bluestone & Stool 5e, Ch \"Pediatric Headaches\", p 989) (Bluestone & Stool 5e, Ch \"Pediatric Headaches\", p 990)"
  },
  {
   "topic": "Facial Paralysis",
   "field": "recognize",
-  "text": "**Pediatric Lyme facial palsy**: in endemic areas, Lyme disease is a leading cause of childhood facial palsy (peak age 5-9 years). Headache at presentation predicts Lyme, palsy can be bilateral, and erythema migrans may be absent. Confirm with a two-tier test (ELISA/IFA, then Western blot). The book treats with oral doxycycline for children 8 and older or amoxicillin under 8, for longer courses (21-28 days) for isolated palsy, and says corticosteroids are contraindicated. Current IDSA/AAP guidance allows short doxycycline courses at any age, generally for about 14-21 days, and does not recommend routine steroids. (Bluestone & Stool 5e, Ch \"Pediatric Headaches\", p 990) (Bluestone & Stool 5e, Ch \"Oral and Facial Neuropathic Pain in Children\", p 998)"
+  "text": "**Pediatric Lyme facial palsy**: in endemic areas, Lyme disease is a leading cause of childhood facial palsy (peak age 5-9 years). Headache at presentation predicts Lyme, palsy can be bilateral, and erythema migrans may be absent. Confirm with a two-tier test (ELISA/IFA, then Western blot). Bluestone & Stool treats with oral doxycycline for children 8 and older or amoxicillin under 8, for longer courses (21-28 days) for isolated palsy, and says corticosteroids are contraindicated. Current IDSA/AAP guidance allows short doxycycline courses at any age, generally for about 14-21 days, and does not recommend routine steroids. (Bluestone & Stool 5e, Ch \"Pediatric Headaches\", p 990) (Bluestone & Stool 5e, Ch \"Oral and Facial Neuropathic Pain in Children\", p 998)"
  },
  {
   "topic": "Facial Pain / Headache vs Rhinogenic Disease",
@@ -2507,7 +2507,7 @@
  {
   "topic": "Allergen Immunotherapy — SCIT / SLIT",
   "field": "manage",
-  "text": "**Duration and disease modification**: when successful, immunotherapy is usually continued 3-5 years at maintenance dose. Benefit then persists for up to about 10 years after stopping, and immunotherapy may lower the risk of progressing from rhinitis to asthma and of new sensitizations, which is a particular argument in children. (The book predates FDA-approved SLIT tablets; current tablets cover grass, ragweed and dust mite.) (Bluestone & Stool 5e, Ch \"Allergic Rhinitis\", p 1087)"
+  "text": "**Duration and disease modification**: when successful, immunotherapy is usually continued 3-5 years at maintenance dose. Benefit then persists for up to about 10 years after stopping, and immunotherapy may lower the risk of progressing from rhinitis to asthma and of new sensitizations, which is a particular argument in children. (Bluestone & Stool predates FDA-approved SLIT tablets; current tablets cover grass, ragweed and dust mite.) (Bluestone & Stool 5e, Ch \"Allergic Rhinitis\", p 1087)"
  },
  {
   "topic": "Allergy Testing & Interpretation",
@@ -2582,7 +2582,7 @@
  {
   "topic": "Infantile Hemangioma / PHACE Syndrome",
   "field": "manage",
-  "text": "**Nasal and periocular hemangiomas**: nasal tip hemangiomas involute slowly and can deform developing alar cartilages, leaving fibrofatty residua, so earlier treatment or surgery may be justified. Periorbital (often superonasal) hemangiomas threaten amblyopia from visual-axis occlusion or astigmatism, which is an indication for treatment. Intranasal hemangiomas present with unilateral obstruction and epistaxis. The book lists Kasabach-Merritt consumptive coagulopathy among hemangioma complications; current understanding attributes it to kaposiform hemangioendothelioma/tufted angioma rather than common infantile hemangioma. (Bluestone & Stool 5e, Ch \"Orbital Swellings\", p 1010) (Bluestone & Stool 5e, Ch \"Tumors of the Nose, Paranasal Sinuses, and Nasopharynx\", p 1109) (Bluestone & Stool 5e, Ch \"Tumors of the Nose, Paranasal Sinuses, and Nasopharynx\", p 1110)"
+  "text": "**Nasal and periocular hemangiomas**: nasal tip hemangiomas involute slowly and can deform developing alar cartilages, leaving fibrofatty residua, so earlier treatment or surgery may be justified. Periorbital (often superonasal) hemangiomas threaten amblyopia from visual-axis occlusion or astigmatism, which is an indication for treatment. Intranasal hemangiomas present with unilateral obstruction and epistaxis. Bluestone & Stool lists Kasabach-Merritt consumptive coagulopathy among hemangioma complications; current understanding attributes it to kaposiform hemangioendothelioma/tufted angioma rather than common infantile hemangioma. (Bluestone & Stool 5e, Ch \"Orbital Swellings\", p 1010) (Bluestone & Stool 5e, Ch \"Tumors of the Nose, Paranasal Sinuses, and Nasopharynx\", p 1109) (Bluestone & Stool 5e, Ch \"Tumors of the Nose, Paranasal Sinuses, and Nasopharynx\", p 1110)"
  },
  {
   "topic": "Juvenile Nasopharyngeal Angiofibroma",
@@ -2677,7 +2677,7 @@
  {
   "topic": "Pediatric OSA / Adenotonsillar Disease",
   "field": "operate",
-  "text": "**Sickle cell and outpatient selection**: For sickle cell disease, transfuse to a hemoglobin of about 10 g/dL, give generous IV hydration, keep the patient warm and treat pain well to avoid a crisis. Outpatient tonsillectomy is reasonable for healthy children over about 3 years old. Admit children much younger than 3, those with severe OSA, those who live far away, and those with Down syndrome, craniofacial anomalies, bleeding disorders or obesity. The chapter used AHI >15 as its severe threshold, but the current AAO-HNS trigger for overnight monitoring is AHI >=10 or nadir <80%. (Bluestone & Stool 5e, Ch \"Tonsillectomy and Adenoidectomy\", p 1205)"
+  "text": "**Sickle cell and outpatient selection**: For sickle cell disease, transfuse to a hemoglobin of about 10 g/dL, give generous IV hydration, keep the patient warm and treat pain well to avoid a crisis. Outpatient tonsillectomy is reasonable for healthy children over about 3 years old. Admit children much younger than 3, those with severe OSA, those who live far away, and those with Down syndrome, craniofacial anomalies, bleeding disorders or obesity. Bluestone & Stool used AHI >15 as its severe threshold, but the current AAO-HNS trigger for overnight monitoring is AHI >=10 or nadir <80%. (Bluestone & Stool 5e, Ch \"Tonsillectomy and Adenoidectomy\", p 1205)"
  },
  {
   "topic": "Pediatric OSA / Adenotonsillar Disease",
@@ -2867,7 +2867,7 @@
  {
   "topic": "Pediatric Reflux / Eosinophilic Esophagitis",
   "field": "manage",
-  "text": "**EoE therapy and dilation safety**: Options include elimination diets (a six-food elimination diet controls about 74%, an amino-acid elemental formula controls about 90% but often needs tube feeding), swallowed topical steroids (viscous budesonide or swallowed fluticasone, with candidiasis as the main side effect), and PPI (pediatric dose about 1 mg/kg twice daily for 8-12 weeks). The book uses the older PPI-responsive esophageal eosinophilia concept. Current consensus counts PPI responders as EoE and treats PPI as first-line therapy, and dupilumab is now approved for EoE. Dilation carries about a 0.8% perforation risk. (Bluestone & Stool 5e, Ch \"Eosinophilic Esophagitis\", p 1342)"
+  "text": "**EoE therapy and dilation safety**: Options include elimination diets (a six-food elimination diet controls about 74%, an amino-acid elemental formula controls about 90% but often needs tube feeding), swallowed topical steroids (viscous budesonide or swallowed fluticasone, with candidiasis as the main side effect), and PPI (pediatric dose about 1 mg/kg twice daily for 8-12 weeks). Bluestone & Stool uses the older PPI-responsive esophageal eosinophilia concept. Current consensus counts PPI responders as EoE and treats PPI as first-line therapy, and dupilumab is now approved for EoE. Dilation carries about a 0.8% perforation risk. (Bluestone & Stool 5e, Ch \"Eosinophilic Esophagitis\", p 1342)"
  },
  {
   "topic": "Pediatric Reflux / Eosinophilic Esophagitis",
@@ -2897,7 +2897,7 @@
  {
   "topic": "Caustic Ingestion",
   "field": "workup",
-  "text": "**Endoscopy timing and the window to avoid**: CONFLICT within sources: the site gives both 24-48 hours and within 24 hours. The book recommends endoscopy at 24-72 hours in symptomatic children. Lesions may be underestimated before 24 hours, and endoscopy should be avoided between days 5 and 15, when the esophageal wall is weakest. Stop advancing the scope at the first severe (circumferential or necrotic) burn. Having two or more of drooling, vomiting and stridor predicts an esophageal burn better than any single sign. Current pediatric guidance favors endoscopy within about 24 hours (generally after 12 hours), and all sources agree on avoiding the subacute window. (Bluestone & Stool 5e, Ch \"Caustic Injuries and Acquired Strictures of the Esophagus\", p 1372)"
+  "text": "**Endoscopy timing and the window to avoid**: CONFLICT within sources: the site gives both 24-48 hours and within 24 hours. Bluestone & Stool recommends endoscopy at 24-72 hours in symptomatic children. Lesions may be underestimated before 24 hours, and endoscopy should be avoided between days 5 and 15, when the esophageal wall is weakest. Stop advancing the scope at the first severe (circumferential or necrotic) burn. Having two or more of drooling, vomiting and stridor predicts an esophageal burn better than any single sign. Current pediatric guidance favors endoscopy within about 24 hours (generally after 12 hours), and all sources agree on avoiding the subacute window. (Bluestone & Stool 5e, Ch \"Caustic Injuries and Acquired Strictures of the Esophagus\", p 1372)"
  },
  {
   "topic": "Caustic Ingestion",
@@ -2907,7 +2907,7 @@
  {
   "topic": "Caustic Ingestion",
   "field": "manage",
-  "text": "**Stricture risk and dilation**: Stricture forms after about 77% of Zargar 2b burns and essentially 100% of grade 3 burns, and grades 0-2a rarely stricture. Start dilation at about 3-4 weeks after barium mapping; dilation that begins late (after about 6 weeks) has more perforations and recurrences. Balloon (radial) dilation tears less than bougies, which exert longitudinal shear. Retrograde dilation over a string through a gastrostomy is the safest for long strictures. Caustic strictures resist dilation more than peptic or anastomotic strictures (success about 60-80%). The book still recommended steroids for grade 2a burns, whereas current reviews treat their benefit as unproven. (Bluestone & Stool 5e, Ch \"Caustic Injuries and Acquired Strictures of the Esophagus\", p 1373)"
+  "text": "**Stricture risk and dilation**: Stricture forms after about 77% of Zargar 2b burns and essentially 100% of grade 3 burns, and grades 0-2a rarely stricture. Start dilation at about 3-4 weeks after barium mapping; dilation that begins late (after about 6 weeks) has more perforations and recurrences. Balloon (radial) dilation tears less than bougies, which exert longitudinal shear. Retrograde dilation over a string through a gastrostomy is the safest for long strictures. Caustic strictures resist dilation more than peptic or anastomotic strictures (success about 60-80%). Bluestone & Stool still recommended steroids for grade 2a burns, whereas current reviews treat their benefit as unproven. (Bluestone & Stool 5e, Ch \"Caustic Injuries and Acquired Strictures of the Esophagus\", p 1373)"
  },
  {
   "topic": "Caustic Ingestion",
@@ -3022,7 +3022,7 @@
  {
   "topic": "Pediatric Vocal Fold Immobility",
   "field": "recognize",
-  "text": "**Epidemiology and etiologic split**: Vocal fold paralysis is usually ranked the second most common congenital laryngeal anomaly causing stridor, after laryngomalacia (this chapter places congenital SGS ahead of it). Unilateral and bilateral cases are about equally frequent. Congenital paralysis is usually bilateral and about half have other anomalies. About 70% of acquired cases stem from congenital neurologic disease (myelomeningocele, Arnold-Chiari, hydrocephalus) or its surgery, while unilateral palsy is most often iatrogenic (PDA ligation, especially under 1500 g, cardiac or esophageal surgery) and left-sided. Bilateral palsy may show paradoxical motion, the folds drawn in on inspiration and opened passively on expiration. (Bluestone & Stool 5e, Ch \"Congenital Laryngeal Anomalies\", p 1524) (Bluestone & Stool 5e, Ch \"Airway Surgery: Open Approach\", p 1603)"
+  "text": "**Epidemiology and etiologic split**: Vocal fold paralysis is usually ranked the second most common congenital laryngeal anomaly causing stridor, after laryngomalacia (Bluestone & Stool places congenital SGS ahead of it). Unilateral and bilateral cases are about equally frequent. Congenital paralysis is usually bilateral and about half have other anomalies. About 70% of acquired cases stem from congenital neurologic disease (myelomeningocele, Arnold-Chiari, hydrocephalus) or its surgery, while unilateral palsy is most often iatrogenic (PDA ligation, especially under 1500 g, cardiac or esophageal surgery) and left-sided. Bilateral palsy may show paradoxical motion, the folds drawn in on inspiration and opened passively on expiration. (Bluestone & Stool 5e, Ch \"Congenital Laryngeal Anomalies\", p 1524) (Bluestone & Stool 5e, Ch \"Airway Surgery: Open Approach\", p 1603)"
  },
  {
   "topic": "Pediatric Vocal Fold Immobility",

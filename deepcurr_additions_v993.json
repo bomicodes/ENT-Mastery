@@ -117,7 +117,7 @@
  {
   "topic": "Velopharyngeal Insufficiency",
   "field": "pathophysiology",
-  "text": "**Post-adenoidectomy and post-palatoplasty VPI**: In this text, VPI after adenoidectomy occurs in about 1 in 1200 children. Risk rises with a repaired cleft or submucous cleft, oromotor delay, generalized hypotonia, intellectual disability, a family history of clefting or VPI, and preoperative nasal regurgitation or hypernasality. Superior-half (partial) adenoidectomy reduces it. Even after palatoplasty, 20-30% of cleft patients still have VPI. Very large tonsils whose upper poles project between the velum and pharyngeal wall can also cause VPI. (Bluestone & Stool 5e, Ch 117, p 1963-1964)"
+  "text": "**Post-adenoidectomy and post-palatoplasty VPI**: In Bluestone & Stool, VPI after adenoidectomy occurs in about 1 in 1200 children. Risk rises with a repaired cleft or submucous cleft, oromotor delay, generalized hypotonia, intellectual disability, a family history of clefting or VPI, and preoperative nasal regurgitation or hypernasality. Superior-half (partial) adenoidectomy reduces it. Even after palatoplasty, 20-30% of cleft patients still have VPI. Very large tonsils whose upper poles project between the velum and pharyngeal wall can also cause VPI. (Bluestone & Stool 5e, Ch 117, p 1963-1964)"
  },
  {
   "topic": "Velopharyngeal Insufficiency",
@@ -517,7 +517,7 @@
  {
   "topic": "Superior Canal Dehiscence",
   "field": "workup",
-  "text": "**VEMP numbers**: In dehiscence, cervical VEMP thresholds are abnormally low (this text uses 65 dB HL or less, versus the 85-95 dB HL normally needed). In confirmed cases the mean threshold was about 67 dB (plus or minus 10) vs about 82 dB HL (plus or minus 5) in unaffected ears. Cervical VEMP tests the saccule and inferior vestibular nerve, and ocular VEMP tests the utricle and superior vestibular nerve, so together they can show which nerve division is involved. For example, ocular VEMP is lost after superior vestibular nerve section while cervical VEMP remains. (Cummings 7e, Ch 134, p 2032)"
+  "text": "**VEMP numbers**: In dehiscence, cervical VEMP thresholds are abnormally low (Cummings uses 65 dB HL or less, versus the 85-95 dB HL normally needed). In confirmed cases the mean threshold was about 67 dB (plus or minus 10) vs about 82 dB HL (plus or minus 5) in unaffected ears. Cervical VEMP tests the saccule and inferior vestibular nerve, and ocular VEMP tests the utricle and superior vestibular nerve, so together they can show which nerve division is involved. For example, ocular VEMP is lost after superior vestibular nerve section while cervical VEMP remains. (Cummings 7e, Ch 134, p 2032)"
  },
  {
   "topic": "Carotid Blowout Syndrome",
@@ -847,12 +847,12 @@
  {
   "topic": "Cochlear Implant Candidacy",
   "field": "manage",
-  "text": "**Pneumococcal vaccination details**: A 2003 CDC study found pneumococcal meningitis in 0.6% of implanted children, about 30 times the rate in age-matched controls. Risk is highest with labyrinthine dysplasia, prior meningitis and the old positioner arrays. The book schedule is a PCV series plus PPSV23 at age 2 for children, and vaccine-naive adults get a conjugate vaccine followed by PPSV23 at least 8 weeks later. CI recipients are not at extra meningococcal risk. Note: ACIP has since replaced PCV13. Children now receive PCV15 or PCV20, and adults receive PCV20 or PCV21 alone or PCV15 followed by PPSV23, so follow the current CDC schedule. (Cummings 7e, Ch 161, pp 2427–2428)"
+  "text": "**Pneumococcal vaccination details**: A 2003 CDC study found pneumococcal meningitis in 0.6% of implanted children, about 30 times the rate in age-matched controls. Risk is highest with labyrinthine dysplasia, prior meningitis and the old positioner arrays. The Cummings schedule is a PCV series plus PPSV23 at age 2 for children, and vaccine-naive adults get a conjugate vaccine followed by PPSV23 at least 8 weeks later. CI recipients are not at extra meningococcal risk. Note: ACIP has since replaced PCV13. Children now receive PCV15 or PCV20, and adults receive PCV20 or PCV21 alone or PCV15 followed by PPSV23, so follow the current CDC schedule. (Cummings 7e, Ch 161, pp 2427–2428)"
  },
  {
   "topic": "Cochlear Implant Candidacy",
   "field": "physiology",
-  "text": "**Why two ears help (bilateral CI, bimodal, SSD)**: *head shadow* is a physical effect and gives the largest benefit. *Squelch* and *summation* are central processes worth about 2–3 dB of signal-to-noise ratio. Horizontal localization error averages about 50–67 degrees with one CI and 24–29 degrees with two, compared with about 14 degrees in normal listeners. About 20% of users have bilateral devices. In SSD, a CI improves hearing in noise, localization and tinnitus more than a bone-conduction device or CROS, which cannot restore localization. CI for SSD was off-label when the book was written and has since been FDA approved (2019, from age 5). (Cummings 7e, Ch 159, p 2411; Ch 161, p 2435; Ch 162, p 2442)"
+  "text": "**Why two ears help (bilateral CI, bimodal, SSD)**: *head shadow* is a physical effect and gives the largest benefit. *Squelch* and *summation* are central processes worth about 2–3 dB of signal-to-noise ratio. Horizontal localization error averages about 50–67 degrees with one CI and 24–29 degrees with two, compared with about 14 degrees in normal listeners. About 20% of users have bilateral devices. In SSD, a CI improves hearing in noise, localization and tinnitus more than a bone-conduction device or CROS, which cannot restore localization. CI for SSD was off-label when Cummings was written and has since been FDA approved (2019, from age 5). (Cummings 7e, Ch 159, p 2411; Ch 161, p 2435; Ch 162, p 2442)"
  },
  {
   "topic": "Cochlear Implant Candidacy",
@@ -1622,7 +1622,7 @@
  {
   "topic": "Cochlear Implant Candidacy",
   "field": "workup",
-  "text": "**Textbook audiometric criteria**: Adults have bilateral moderate-to-profound SNHL with best-aided sentence scores of 50% or less in the ear to be implanted and 60% or less binaurally. The book says CMS (Medicare) is stricter at 40% or less, but the 2022 CMS coverage update raised the cutoff to 60% or less. Hybrid (electroacoustic) labeling requires low-frequency thresholds (500 Hz and below) better than about 60 dB HL with a 2-4 kHz PTA of at least 75 dB HL in the implant ear, and aided CNC word scores of 10-60% in that ear. For children the book gives at least 12 months by FDA labeling, but current labeling for some devices starts at 9 months, and earlier implantation is done after meningitis. Children also need a 3-6 month aid trial (waived for postmeningitic ossification), profound loss at 12-24 months or severe-to-profound loss after 24 months, and open-set word scores of 30% or less (MLNT/LNT). Adult testing uses AzBio, CNC and BKB-SIN. (K.J. Lee 12e, Ch 20, p 377, 380-381)"
+  "text": "**Textbook audiometric criteria**: Adults have bilateral moderate-to-profound SNHL with best-aided sentence scores of 50% or less in the ear to be implanted and 60% or less binaurally. K.J. Lee says CMS (Medicare) is stricter at 40% or less, but the 2022 CMS coverage update raised the cutoff to 60% or less. Hybrid (electroacoustic) labeling requires low-frequency thresholds (500 Hz and below) better than about 60 dB HL with a 2-4 kHz PTA of at least 75 dB HL in the implant ear, and aided CNC word scores of 10-60% in that ear. For children K.J. Lee gives at least 12 months by FDA labeling, but current labeling for some devices starts at 9 months, and earlier implantation is done after meningitis. Children also need a 3-6 month aid trial (waived for postmeningitic ossification), profound loss at 12-24 months or severe-to-profound loss after 24 months, and open-set word scores of 30% or less (MLNT/LNT). Adult testing uses AzBio, CNC and BKB-SIN. (K.J. Lee 12e, Ch 20, p 377, 380-381)"
  },
  {
   "topic": "Cochlear Implant Candidacy",
@@ -1652,7 +1652,7 @@
  {
   "topic": "Cochlear Implant Failure / Revision",
   "field": "manage",
-  "text": "**Acute otitis media in a CI recipient**: never use watchful waiting. Within about 2 months of surgery, treat with parenteral antibiotics. After 2 months, use high-dose amoxicillin-clavulanate, escalating to IV therapy at any sign of failure. Do tympanocentesis for treatment failure, and LP if meningitis is suspected. Tympanostomy tubes can coexist with CIs. For recurrent AOM, consider staged subtotal petrosectomy before implantation. Vaccination: the book cites PCV13 at least 2 weeks before surgery, then PPSV23 at least 8 weeks later. Current CDC adult schedules use PCV20 or PCV21 alone, or PCV15 followed by PPSV23, so follow the current CDC schedule. (K.J. Lee 12e, Ch 22, p 414-415); (K.J. Lee 12e, Ch 20, p 382)"
+  "text": "**Acute otitis media in a CI recipient**: never use watchful waiting. Within about 2 months of surgery, treat with parenteral antibiotics. After 2 months, use high-dose amoxicillin-clavulanate, escalating to IV therapy at any sign of failure. Do tympanocentesis for treatment failure, and LP if meningitis is suspected. Tympanostomy tubes can coexist with CIs. For recurrent AOM, consider staged subtotal petrosectomy before implantation. Vaccination: K.J. Lee cites PCV13 at least 2 weeks before surgery, then PPSV23 at least 8 weeks later. Current CDC adult schedules use PCV20 or PCV21 alone, or PCV15 followed by PPSV23, so follow the current CDC schedule. (K.J. Lee 12e, Ch 22, p 414-415); (K.J. Lee 12e, Ch 20, p 382)"
  },
  {
   "topic": "Facial Paralysis",
@@ -2052,7 +2052,7 @@
  {
   "topic": "Anaphylaxis",
   "field": "manage",
-  "text": "**Epinephrine route (book vs current)**: Older allergy texts, including this chapter's SCIT reaction protocol, give epinephrine 0.3 mL subcutaneously, along with lying the patient flat, oxygen, IV fluids, a proximal tourniquet, IV diphenhydramine and a steroid. Current guidelines instead give 1 mg/mL epinephrine intramuscularly into the anterolateral thigh, 0.01 mg/kg up to 0.5 mg in adults, repeated every 5-15 minutes as needed. Intramuscular dosing reaches peak levels faster and is the board answer. Late reactions can follow apparent recovery, so observe the patient. (K.J. Lee 12e, Ch 59, p 1146)"
+  "text": "**Epinephrine route (book vs current)**: Older allergy texts, including K.J. Lee's SCIT reaction protocol, give epinephrine 0.3 mL subcutaneously, along with lying the patient flat, oxygen, IV fluids, a proximal tourniquet, IV diphenhydramine and a steroid. Current guidelines instead give 1 mg/mL epinephrine intramuscularly into the anterolateral thigh, 0.01 mg/kg up to 0.5 mg in adults, repeated every 5-15 minutes as needed. Intramuscular dosing reaches peak levels faster and is the board answer. Late reactions can follow apparent recovery, so observe the patient. (K.J. Lee 12e, Ch 59, p 1146)"
  },
  {
   "topic": "Oral Allergy Syndrome (Pollen-Food Syndrome)",
@@ -2072,7 +2072,7 @@
  {
   "topic": "Subglottic / Tracheal Stenosis",
   "field": "operate",
-  "text": "**Release maneuvers and length gained**: Typical length gained: blunt anterior mobilization of the larynx and trachea, about 3 cm. Partial incision of annular ligaments on opposite sides above and below the anastomosis, about 1.5 cm. Suprahyoid laryngeal release, about 5 cm in this text (Cummings cites 2-3 cm, closer to most series). Infrahyoid (thyrohyoid) release gains length but causes more dysphagia and aspiration, so the suprahyoid release is preferred. (K.J. Lee 12e, Ch 60, p 1197)"
+  "text": "**Release maneuvers and length gained**: Typical length gained: blunt anterior mobilization of the larynx and trachea, about 3 cm. Partial incision of annular ligaments on opposite sides above and below the anastomosis, about 1.5 cm. Suprahyoid laryngeal release, about 5 cm in K.J. Lee (Cummings cites 2-3 cm, closer to most series). Infrahyoid (thyrohyoid) release gains length but causes more dysphagia and aspiration, so the suprahyoid release is preferred. (K.J. Lee 12e, Ch 60, p 1197)"
  },
  {
   "topic": "Glomus Tumor / Paraganglioma",
@@ -2252,7 +2252,7 @@
  {
   "topic": "Subglottic / Tracheal Stenosis",
   "field": "operate",
-  "text": "**Tracheal resection technique**: dissect directly on the cartilage without seeking the RLNs, and free no more than 1-2 cm of normal trachea beyond the cuts to preserve blood supply. Close the membranous wall first, keep all knots outside the lumen, and leak-test under saline. If the innominate artery is exposed, interpose a sternohyoid flap. This chapter keeps the chin-to-chest stitch for 2 weeks, with voice rest for 3-5 days and a chest film to check for pneumothorax. (Operative Techniques in Laryngology 2024, Ch 59, p 520-524)"
+  "text": "**Tracheal resection technique**: dissect directly on the cartilage without seeking the RLNs, and free no more than 1-2 cm of normal trachea beyond the cuts to preserve blood supply. Close the membranous wall first, keep all knots outside the lumen, and leak-test under saline. If the innominate artery is exposed, interpose a sternohyoid flap. Operative Techniques in Laryngology keeps the chin-to-chest stitch for 2 weeks, with voice rest for 3-5 days and a chest film to check for pneumothorax. (Operative Techniques in Laryngology 2024, Ch 59, p 520-524)"
  },
  {
   "topic": "Chronic Cough / Laryngeal Hypersensitivity",

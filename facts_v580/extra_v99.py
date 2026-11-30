@@ -17623,7 +17623,7 @@ EXTRA = [
 {
 "qid": "v490-v99q-6-61",
 "front": "cVEMP threshold in superior canal dehiscence?",
-"back": "Abnormally low, 65 dB HL or less in this text (normal 85-95)."
+"back": "Abnormally low, 65 dB HL or less in Cummings (normal 85-95)."
 },
 {
 "qid": "v490-otology-1-61",
