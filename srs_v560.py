@@ -53,6 +53,9 @@ def ensure_schema():
         user_id INTEGER PRIMARY KEY, exam_date TEXT, new_per_day INTEGER DEFAULT 20,
         sources TEXT DEFAULT 'fact,check', domains TEXT DEFAULT '', updated_at TEXT)""")
     c.execute("CREATE TABLE IF NOT EXISTS srs_meta (k TEXT PRIMARY KEY, v TEXT)")
+    # v100: undo stack for ratings made in a Flashcards session (the card as it was before the rating)
+    c.execute(f"""CREATE TABLE IF NOT EXISTS srs_undo (
+        id {pk}, user_id INTEGER NOT NULL, card_id TEXT NOT NULL, prev TEXT, ts REAL)""")
     c.commit()
     c.close()
 
@@ -384,6 +387,54 @@ def rate(uid, cid, rating, source="cards", now=None):
     return nxt
 
 
+# ------------------------------------------------------------------------------------- undo (v100)
+UNDO_KEEP = 50          # undo steps kept per user
+UNDO_WINDOW = 12 * 3600  # a rating can be undone for 12 hours
+
+
+def rate_with_undo(uid, cid, rating, now=None):
+    """Rate a card from a Flashcards session and remember how it was, so the rating can be undone."""
+    now = now or time.time()
+    row = _card_row(uid, cid)
+    _run("INSERT INTO srs_undo (user_id, card_id, prev, ts) VALUES (?,?,?,?)",
+         (uid, cid, json.dumps(row) if row else None, now))
+    old = _rows("SELECT id FROM srs_undo WHERE user_id=? ORDER BY id DESC", (uid,))[UNDO_KEEP:]
+    if old:
+        _run("DELETE FROM srs_undo WHERE user_id=? AND id<=?", (uid, old[0]["id"]))
+    return rate(uid, cid, rating, source="cards", now=now)
+
+
+def can_undo(uid, now=None):
+    now = now or time.time()
+    r = _rows("SELECT COUNT(*) AS n FROM srs_undo WHERE user_id=? AND ts>=?", (uid, now - UNDO_WINDOW))
+    return bool(r and int(r[0]["n"] or 0))
+
+
+def undo_last(uid, now=None):
+    """Put the most recently rated card back exactly as it was. Returns (card_id, restored_row) or (None, None)."""
+    now = now or time.time()
+    r = _rows("SELECT id, card_id, prev FROM srs_undo WHERE user_id=? AND ts>=? ORDER BY id DESC LIMIT 1",
+              (uid, now - UNDO_WINDOW))
+    if not r:
+        return None, None
+    u = r[0]
+    cid = u["card_id"]
+    prev = json.loads(u["prev"]) if u.get("prev") else None
+    if prev is None:
+        _run("DELETE FROM srs_cards WHERE user_id=? AND card_id=?", (uid, cid))
+    else:
+        _run("UPDATE srs_cards SET state=?, ease=?, interval_days=?, due_at=?, reps=?, lapses=?, last_review=?, "
+             "relearn_interval=?, introduced_at=? WHERE user_id=? AND card_id=?",
+             (prev.get("state"), prev.get("ease"), prev.get("interval_days"), prev.get("due_at"), prev.get("reps"),
+              prev.get("lapses"), prev.get("last_review"), prev.get("relearn_interval"), prev.get("introduced_at"),
+              uid, cid))
+    # drop the review from the log too, so today's new-card count and stats are as before
+    _run("DELETE FROM srs_log WHERE id = (SELECT MAX(id) FROM srs_log WHERE user_id=? AND card_id=? AND source='cards')",
+         (uid, cid))
+    _run("DELETE FROM srs_undo WHERE id=?", (u["id"],))
+    return cid, prev
+
+
 def record_answer(uid, qid, correct, catalog=None):
     """Hook for answers given anywhere on the site (bank, exams, tutor blocks).
 
@@ -614,7 +665,7 @@ def install_srs_v560(app, data, app_mod=None):
         sm = summary(u, catalog, now)
         counts = {"due": sm["due_now"], "learning": sm["learning"], "new_left": sm["new_left_today"]}
         if not cid:
-            return {"done": True, "counts": counts}
+            return {"done": True, "counts": counts, "can_undo": can_undo(u)}
         card = catalog.render(cid)
         if not card:
             # source vanished: drop the card from the schedule and move on
@@ -624,7 +675,7 @@ def install_srs_v560(app, data, app_mod=None):
         card["queue"] = kind
         card["state"] = row.get("state")
         card["intervals"] = preview_intervals(row, exam=exam_ts(get_settings(u)))
-        return {"done": False, "card": card, "counts": counts}
+        return {"done": False, "card": card, "counts": counts, "can_undo": can_undo(u)}
 
     def cards_missed():
         """v99: cards rated Again in the last 30 days, grouped by curriculum topic."""
@@ -660,8 +711,25 @@ def install_srs_v560(app, data, app_mod=None):
         if cid not in catalog.cards or r not in RATINGS:
             return jsonify({"error": "bad card or rating"}), 400
         u = uid()
-        rate(u, cid, r)
+        rate_with_undo(u, cid, r)
         return jsonify(_payload(u))
+
+    def api_undo():
+        """v100: undo the last rating and show that card again, front side up."""
+        u = uid()
+        cid, prev = undo_last(u)
+        if not cid:
+            return jsonify(dict(_payload(u), undone=False))
+        card = catalog.render(cid)
+        if not card:
+            return jsonify(dict(_payload(u), undone=False))
+        row = prev or {"state": "new", "ease": 2.5, "interval_days": 0}
+        sm = summary(u, catalog)
+        card["queue"] = "new" if row.get("state") in (None, "new") else "review"
+        card["state"] = row.get("state")
+        card["intervals"] = preview_intervals(row, exam=exam_ts(get_settings(u)))
+        return jsonify({"done": False, "card": card, "undone": True, "can_undo": can_undo(u),
+                        "counts": {"due": sm["due_now"], "learning": sm["learning"], "new_left": sm["new_left_today"]}})
 
     # --- v60: offline study. The page saves a pack of upcoming cards and queues ratings
     # made without a connection; /api/cards/sync replays them at their real review times.
@@ -720,6 +788,7 @@ def install_srs_v560(app, data, app_mod=None):
         ("/cards/missed", "cards_missed_v990", cards_missed, ["GET"]),
         ("/api/cards/next", "api_cards_next_v560", api_next, ["GET"]),
         ("/api/cards/rate", "api_cards_rate_v560", api_rate, ["POST"]),
+        ("/api/cards/undo", "api_cards_undo_v100", api_undo, ["POST"]),
         ("/api/cards/pack", "api_cards_pack_v600", api_pack, ["GET"]),
         ("/api/cards/sync", "api_cards_sync_v600", api_sync, ["POST"]),
     ]

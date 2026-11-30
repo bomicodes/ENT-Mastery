@@ -27,10 +27,12 @@
         <button type="button" data-r="3" class="r-good"><b>Good</b><small id="iv3"></small><kbd>3</kbd></button>
         <button type="button" data-r="4" class="r-easy"><b>Easy</b><small id="iv4"></small><kbd>4</kbd></button>
       </div>
+      <button type="button" class="cards-undo-btn" id="cs-undo" hidden title="Go back to the previous card and rate it again">↶ Undo last card <kbd>U</kbd></button>
     </div>
   </article>
   <section class="card cards-done" id="cs-done" hidden>
     <h2>All done for now</h2>
+    <p><button type="button" class="cards-undo-btn" id="cs-undo-done" hidden>↶ Undo last card</button></p>
     <p id="cs-done-msg">No cards are due and today's new cards are finished. Come back tomorrow; anything you missed today will be waiting.</p>
     <p><a class="case-btn" href="/cards">Back to Flashcards</a> <a href="/exam">or build a timed block</a></p>
   </section>
@@ -47,10 +49,11 @@
 (function(){
   var $=function(id){return document.getElementById(id)};
   var esc=function(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
-  var card=null, flipped=false, busy=false, done=0;
+  var card=null, flipped=false, busy=false, done=0, canUndo=false, hist=[];
+  function undoUI(){ var on=offline?hist.some(function(h){return h.offline}):canUndo; $('cs-undo').hidden=!on; $('cs-undo-done').hidden=!on; }
   function counts(c){ $('cs-counts').innerHTML='<span><b>'+c.due+'</b> due</span><span><b>'+c.learning+'</b> learning</span><span><b>'+c.new_left+'</b> new left today</span><span><b>'+done+'</b> reviewed this session</span>'; }
   function show(p){
-    busy=false; counts(p.counts||{due:0,learning:0,new_left:0});
+    busy=false; if(p.can_undo!=null)canUndo=!!p.can_undo; counts(p.counts||{due:0,learning:0,new_left:0}); undoUI();
     if(p.done){ $('cs-card').hidden=true; $('cs-done').hidden=false; return; }
     card=p.card; flipped=false;
     $('cs-done').hidden=true; $('cs-card').hidden=false; $('cs-back').hidden=true; $('cs-rate').hidden=true; $('cs-rate-label').hidden=true; $('cs-flip').hidden=false; $('cs-prompt').hidden=false;
@@ -94,7 +97,8 @@
     if(!c){ show({done:true,counts:cnt}); $('cs-done-msg').textContent='You have finished the cards saved on this device. Reconnect to sync your ratings and get more.'; return; }
     c.intervals={}; show({done:false,card:c,counts:cnt}); }
   function rateOffline(r){ var q=queue(); q.push({card_id:card.id,rating:r,ts:Date.now()/1000,was_new:card.queue==='new'}); store.set(QUEUE,q);
-    if(r===1){ var again=Object.assign({},card,{queue:'due'}); local.splice(Math.min(3,local.length),0,again); }
+    var again=null; if(r===1){ again=Object.assign({},card,{queue:'due'}); local.splice(Math.min(3,local.length),0,again); }
+    hist.push({card:card,r:r,offline:true,again:again});
     banner(); nextLocal(); }
   function load(){ sync().then(function(){ return fetch('/api/cards/next',{credentials:'same-origin'}); })
     .then(function(r){ if(!r.ok)throw new Error(r.status); return r.json(); }).then(function(p){ show(p); savePack(); banner(); }).catch(goOffline); }
@@ -103,8 +107,30 @@
     var items=Object.keys(missed).map(function(x){return missed[x]}).sort(function(a,b){return b.n-a.n});
     $('cs-missed-list').innerHTML=items.map(function(m){return '<li><a href="'+esc(m.link)+'" target="_blank" rel="noopener">'+esc(m.topic)+'</a> <span class="muted">· missed '+m.n+'×</span></li>'}).join('');
     $('cs-missed').hidden=false; }
+  function unMiss(c){ if(!c||!c.learn_link||!missed[c.learn_link])return; if(--missed[c.learn_link].n<=0)delete missed[c.learn_link];
+    var items=Object.keys(missed).map(function(x){return missed[x]}).sort(function(a,b){return b.n-a.n});
+    $('cs-missed-list').innerHTML=items.map(function(m){return '<li><a href="'+esc(m.link)+'" target="_blank" rel="noopener">'+esc(m.topic)+'</a> <span class="muted">· missed '+m.n+'×</span></li>'}).join('');
+    $('cs-missed').hidden=!items.length; }
+  function undo(){
+    if(busy)return;
+    if(offline){
+      var h=null; for(var i=hist.length-1;i>=0;i--){ if(hist[i].offline){ h=hist.splice(i,1)[0]; break; } }
+      if(!h)return; var q=queue(); if(q.length&&q[q.length-1].card_id===h.card.id){ q.pop(); store.set(QUEUE,q); }
+      if(h.again){ var k=local.indexOf(h.again); if(k>=0)local.splice(k,1); }
+      if(h.r===1)unMiss(h.card); if(done>0)done--;
+      if(card)local.unshift(card); local.unshift(h.card); banner(); nextLocal(); return;
+    }
+    if(!canUndo)return; busy=true;
+    fetch('/api/cards/undo',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:'{}'})
+      .then(function(x){ if(!x.ok)throw new Error(x.status); return x.json(); })
+      .then(function(p){ if(p.undone){ if(done>0)done--; var h=hist.length?hist[hist.length-1]:null;
+          if(h&&p.card&&h.card.id===p.card.id){ hist.pop(); if(h.r===1)unMiss(h.card); } }
+        show(p); })
+      .catch(function(){ busy=false; });
+  }
   function rate(r){
     if(!card||!flipped||busy)return; if(r===1)noteMiss(card); busy=true; done++;
+    if(!offline)hist.push({card:card,r:r,offline:false}); if(hist.length>50)hist.shift();
     if(offline){ busy=false; rateOffline(r); return; }
     fetch('/api/cards/rate',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({card_id:card.id,rating:r})})
       .then(function(x){ if(!x.ok)throw new Error(x.status); return x.json(); }).then(show)
@@ -112,11 +138,14 @@
   }
   window.addEventListener('online',function(){ if(offline){ sync().then(function(){ offline=false; banner(); }); } });
   $('cs-flip').addEventListener('click',flip);
+  $('cs-undo').addEventListener('click',undo); $('cs-undo-done').addEventListener('click',undo);
   document.querySelectorAll('#cs-rate button').forEach(function(b){ b.addEventListener('click',function(){ rate(parseInt(b.dataset.r,10)); }); });
   document.addEventListener('keydown',function(e){
     if(e.target&&/input|textarea|select/i.test(e.target.tagName))return;
     if(e.key===' '||e.key==='Enter'){ e.preventDefault(); flip(); }
     else if(/^[1-4]$/.test(e.key)){ rate(parseInt(e.key,10)); }
+    else if((e.key==='u'||e.key==='U')&&!e.metaKey&&!e.ctrlKey&&!e.altKey){ e.preventDefault(); undo(); }
+    else if((e.key==='z'||e.key==='Z')&&(e.metaKey||e.ctrlKey)&&!e.shiftKey){ e.preventDefault(); undo(); }
   });
   load();
 })();
