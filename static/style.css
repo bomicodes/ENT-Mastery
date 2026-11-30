@@ -747,11 +747,12 @@ button,input,select{font-family:inherit}
 .page-jump button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:5px 9px;font-size:12px;font-weight:700;cursor:pointer}
 .page-jump button:hover{background:var(--teal);color:#fff;border-color:var(--teal)}
 @media(max-width:560px){.pagination{flex-direction:column;align-items:flex-start}}
-/* v101: per-section source drop-down (inline source tags are moved here) */
-.tt-cites{margin:6px 0 12px;padding:8px 12px;border:1px solid var(--line);border-radius:9px;background:#f7faf9;font-size:12px;color:var(--muted)}
-.tt-cites summary{display:flex;align-items:center;gap:8px;cursor:pointer;list-style:none;font-weight:700;color:var(--muted)}
-.tt-cites summary::-webkit-details-marker{display:none}
-.tt-cites summary::after{content:'Show \25b8';margin-left:auto;color:var(--teal);font-size:11px;font-weight:700}
-.tt-cites[open] summary::after{content:'Hide \25be'}
+/* v101: per-section source drop-down (inline source tags are moved here).
+   v102: more space above it, and page-level details/summary styles (e.g. Daily Path) no longer leak in. */
+details.tt-cites{margin:18px 0 12px!important;padding:8px 12px!important;border:1px solid var(--line)!important;border-radius:9px;background:#f7faf9;font-size:12px;color:var(--muted)}
+details.tt-cites>summary{display:flex;align-items:center;gap:8px;cursor:pointer;list-style:none;font-weight:700;font-size:12px;color:var(--muted);padding:0!important;margin:0!important;border:0!important;background:none!important}
+details.tt-cites>summary::-webkit-details-marker{display:none}
+details.tt-cites>summary::after{content:'Show \25b8';margin-left:auto;color:var(--teal);font-size:11px;font-weight:700}
+details.tt-cites[open]>summary::after{content:'Hide \25be'}
 .tt-cites-n{background:#fff;border:1px solid var(--line);border-radius:99px;padding:1px 7px;font-size:11px}
-.tt-cites ul{margin:8px 0 2px;padding-left:16px}.tt-cites li{margin:3px 0;line-height:1.4;overflow-wrap:anywhere}
+details.tt-cites ul{margin:8px 0 2px;padding-left:16px}details.tt-cites li{margin:3px 0;line-height:1.4;overflow-wrap:anywhere}
