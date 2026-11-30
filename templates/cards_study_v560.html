@@ -38,6 +38,7 @@
   </section>
   <p class="muted cards-error" id="cs-error" hidden>Could not reach the server, and no cards are saved on this device yet. Open this page once while online to save a pack for offline study.</p>
   <p class="cards-offline" id="cs-offline" hidden></p>
+  <p class="cards-offline" id="cs-update" hidden>ENT Mastery was updated. <a href="/cards/study">Reload to get the latest version</a> (your ratings are saved).</p>
   <section class="card cards-missed" id="cs-missed" hidden>
     <h2>Missed this session</h2>
     <p class="muted">Topics behind the cards you marked Again. Open one to read the curriculum.</p>
@@ -49,11 +50,12 @@
 (function(){
   var $=function(id){return document.getElementById(id)};
   var esc=function(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+  var PAGE_V='{{ ASSET_V }}';
   var card=null, flipped=false, busy=false, done=0, canUndo=false, hist=[];
   function undoUI(){ var on=offline?hist.some(function(h){return h.offline}):canUndo; $('cs-undo').hidden=!on; $('cs-undo-done').hidden=!on; }
   function counts(c){ $('cs-counts').innerHTML='<span><b>'+c.due+'</b> due</span><span><b>'+c.learning+'</b> learning</span><span><b>'+c.new_left+'</b> new left today</span><span><b>'+done+'</b> reviewed this session</span>'; }
   function show(p){
-    busy=false; if(p.can_undo!=null)canUndo=!!p.can_undo; counts(p.counts||{due:0,learning:0,new_left:0}); undoUI();
+    busy=false; if(p.can_undo!=null)canUndo=!!p.can_undo; if(p.v&&p.v!==PAGE_V)$('cs-update').hidden=false; counts(p.counts||{due:0,learning:0,new_left:0}); undoUI();
     if(p.done){ $('cs-card').hidden=true; $('cs-done').hidden=false; return; }
     card=p.card; flipped=false;
     $('cs-done').hidden=true; $('cs-card').hidden=false; $('cs-back').hidden=true; $('cs-rate').hidden=true; $('cs-rate-label').hidden=true; $('cs-flip').hidden=false; $('cs-prompt').hidden=false;
