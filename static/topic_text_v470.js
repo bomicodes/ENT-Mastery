@@ -15,7 +15,9 @@
       var ch = piece[i];
       if(ch === '(') depth++;
       else if(ch === ')') depth = Math.max(0, depth-1);
-      else if(ch === ';' && depth === 0 && /\s/.test(piece[i+1] || '')){
+      // v101: split only where the next clause starts a new item ("II = ...", "**Label**", "GPA ..."), never
+      // before a lowercase continuation such as "; a granulomatous process ...", which would orphan a fragment.
+      else if(ch === ';' && depth === 0 && /^\s+(\*\*|[A-Z0-9])/.test(piece.slice(i+1))){
         parts.push(piece.slice(start, i).trim()); start = i + 1;
       }
     }
@@ -84,7 +86,15 @@
       var text = normalizeBoldBoundary(ex.text.trim()); if(!text) return;
       // keep initials such as "K.J. Lee" or "et al." from being read as sentence ends
       text = text.replace(/\b([A-Z])\.([A-Z])\.(?=\s)/g, '$1\uE000$2\uE000').replace(/\bet al\.(?=\s+[a-z(,])/g, 'et al\uE000');
+      var pieces = [];
       sentences(text).flatMap(splitLongClause).forEach(function(piece){
+        var prev = pieces.length ? pieces[pieces.length-1] : null;
+        // v101: a lowercase continuation after a quoted question or a semicolon belongs to the line before
+        if(prev && /^[a-z]/.test(piece) && /([?!]['"’”]?|;)$/.test(prev)) pieces[pieces.length-1] = prev + ' ' + piece;
+        // a sentence that simply starts lowercase gets a capital (but not names such as cVEMP)
+        else pieces.push(/^[a-z]+\b/.test(piece) && !/^[a-z]+[A-Z]/.test(piece) ? piece[0].toUpperCase() + piece.slice(1) : piece);
+      });
+      pieces.forEach(function(piece){
         piece = piece.replace(/\uE000/g, '.');
         if(!/[A-Za-z0-9]/.test(piece)) return;
         var li = document.createElement('li'); li.innerHTML = mdInline(piece); list.appendChild(li);

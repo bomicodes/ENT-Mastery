@@ -698,8 +698,13 @@ def install_srs_v560(app, data, app_mod=None):
         groups = sorted(topics.values(), key=lambda t: (-t["misses"], -t["last"]))
         return render_template("cards_missed_v990.html", groups=groups)
 
+    def _ver(payload):
+        # v101: lets an open study tab notice that the site was updated and offer a reload
+        payload["v"] = app.jinja_env.globals.get("ASSET_V")
+        return payload
+
     def api_next():
-        return jsonify(_payload(uid()))
+        return jsonify(_ver(_payload(uid())))
 
     def api_rate():
         body = request.get_json(force=True) or {}
@@ -712,7 +717,7 @@ def install_srs_v560(app, data, app_mod=None):
             return jsonify({"error": "bad card or rating"}), 400
         u = uid()
         rate_with_undo(u, cid, r)
-        return jsonify(_payload(u))
+        return jsonify(_ver(_payload(u)))
 
     def api_undo():
         """v100: undo the last rating and show that card again, front side up."""
