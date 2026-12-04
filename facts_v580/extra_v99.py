@@ -14132,8 +14132,8 @@ EXTRA = [
 },
 {
 "qid": "v490-v99q-5-35",
-"front": "Down syndrome: atlas-dens interval warranting further assessment?",
-"back": "Above 4 mm on flexion-extension films."
+"front": "Down syndrome: atlantodental interval (ADI) that warrants further assessment?",
+"back": "Above 4 mm on flexion-extension films. (ADI = the gap between the front arch of C1 and the dens on a lateral neck film; a wide gap means a lax transverse ligament.)"
 },
 {
 "qid": "v124_ped_02",
@@ -14143,7 +14143,7 @@ EXTRA = [
 {
 "qid": "v490-v99q-5-35",
 "front": "Grisel syndrome: timing and diagnostic finding?",
-"back": "About a week post-op; atlas-dens interval above 4 mm in a child."
+"back": "About a week post-op; atlantodental interval (ADI) above 4 mm in a child."
 },
 {
 "qid": "v490-v99q-5-34",
@@ -17623,7 +17623,7 @@ EXTRA = [
 {
 "qid": "v490-v99q-6-61",
 "front": "cVEMP threshold in superior canal dehiscence?",
-"back": "Abnormally low, 65 dB HL or less in this text (normal 85-95)."
+"back": "Abnormally low, 65 dB HL or less in Cummings (normal 85-95)."
 },
 {
 "qid": "v490-otology-1-61",

@@ -820,7 +820,7 @@ VIGNETTES = [
     {
         "topic": "Pediatric OSA / Adenotonsillar Disease",
         "concept_id": "v6-pediatric-otolaryngology-pediatric-osa-adenotonsillar-disease",
-        "stem": "A 6-year-old girl had adenotonsillectomy 8 days ago after a recent upper respiratory infection. She now holds her head tilted and rotated to one side, with neck pain and refusal to turn her head, but no fever, trismus or drooling. Neurologic exam is normal. Imaging shows an atlas-dens interval of 6 mm. What is the diagnosis?",
+        "stem": "A 6-year-old girl had adenotonsillectomy 8 days ago after a recent upper respiratory infection. She now holds her head tilted and rotated to one side, with neck pain and refusal to turn her head, but no fever, trismus or drooling. Neurologic exam is normal. Imaging shows an atlantodental interval (ADI) of 6 mm. What is the diagnosis?",
         "choices": [
             "Retropharyngeal abscess",
             "Benign postoperative muscle spasm",
@@ -828,14 +828,14 @@ VIGNETTES = [
             "Torticollis from sternocleidomastoid fibromatosis",
         ],
         "answer": 2,
-        "explanation": "Grisel syndrome is nontraumatic atlantoaxial subluxation. Inflammation spreading from the pharynx loosens the transverse ligament after adenoidectomy, pharyngeal infection or prevertebral injection, and a recent URI raises the risk. It presents about a week after surgery with neck pain and torticollis. An atlas-dens interval above 4 mm in a child confirms it. Treat with immobilization and urgent neurosurgical or spine consultation. Down syndrome carries a higher baseline risk.",
+        "explanation": "Grisel syndrome is nontraumatic atlantoaxial subluxation. Inflammation spreading from the pharynx loosens the transverse ligament after adenoidectomy, pharyngeal infection or prevertebral injection, and a recent URI raises the risk. It presents about a week after surgery with neck pain and torticollis. An atlantodental interval (ADI) above 4 mm in a child confirms it. Treat with immobilization and urgent neurosurgical or spine consultation. Down syndrome carries a higher baseline risk.",
         "why_wrong": [
-            "No fever or airway signs, and the widened atlas-dens interval points elsewhere.",
-            "Simple spasm would not widen the atlas-dens interval beyond 4 mm.",
+            "No fever or airway signs, and the widened ADI points elsewhere.",
+            "Simple spasm would not widen the ADI beyond 4 mm.",
             "Correct.",
             "Sternocleidomastoid fibromatosis is an infant condition, not postoperative subluxation.",
         ],
-        "board_pearl": "Torticollis about a week after adenoidectomy with atlas-dens interval over 4 mm: Grisel syndrome.",
+        "board_pearl": "Torticollis about a week after adenoidectomy with an atlantodental interval (ADI) over 4 mm: Grisel syndrome.",
         "curveball": "Which surgical habit during adenoidectomy helps avoid eustachian tube stenosis?",
         "curveball_answer": "Avoid cautery or curettage at the torus tubarius. Circumferential scarring from overly aggressive removal can also cause nasopharyngeal stenosis, which often recurs after repair. Velopharyngeal insufficiency is another risk, more likely with a submucous cleft or preoperative hypernasality.",
         "learning_stage": "foundation",

@@ -152,7 +152,7 @@
  {
   "topic": "Aging Face / Injectables / Resurfacing",
   "field": "workup",
-  "text": "**Laser resurfacing contraindications and complications**: Avoid ablative resurfacing after isotretinoin within the prior 1-2 years, in scleroderma, active acne, prior facial burns, or prior head and neck radiation (all impair reepithelialization). This is the book view. The 2017 ASDS consensus found insufficient evidence to delay superficial peels, nonablative lasers or fractional ablative lasers after isotretinoin, but still advises against fully ablative laser and mechanical dermabrasion on or soon after it. Complications are prolonged erythema, scarring and dyschromia, with higher pigmentary risk in Fitzpatrick III and darker skin. (K.J. Lee 12e, Ch 3, p 72)"
+  "text": "**Laser resurfacing contraindications and complications**: Avoid ablative resurfacing after isotretinoin within the prior 1-2 years, in scleroderma, active acne, prior facial burns, or prior head and neck radiation (all impair reepithelialization). This is the K.J. Lee view. The 2017 ASDS consensus found insufficient evidence to delay superficial peels, nonablative lasers or fractional ablative lasers after isotretinoin, but still advises against fully ablative laser and mechanical dermabrasion on or soon after it. Complications are prolonged erythema, scarring and dyschromia, with higher pigmentary risk in Fitzpatrick III and darker skin. (K.J. Lee 12e, Ch 3, p 72)"
  },
  {
   "topic": "Tongue Base Surgery",
@@ -227,12 +227,12 @@
  {
   "topic": "Hemostasis / Coagulopathy / Antithrombotic Management in ENT",
   "field": "manage",
-  "text": "**DOAC hold times**: For standard-risk procedures hold rivaroxaban, apixaban and edoxaban about 24 h (48 h if CrCl under 50 for rivaroxaban/apixaban) and dabigatran about 48 h (it is 80% renally cleared). DOACs need no bridging. Low-risk procedures (skin biopsy, endoscopy without biopsy, dental work) usually proceed on aspirin or clopidogrel. Otherwise the book stops antiplatelets 7-10 days before elective surgery, while current ACCP 2022 guidance stops clopidogrel about 5 days (prasugrel 7) before surgery and often continues aspirin, in coordination with cardiology. (K.J. Lee 12e, Ch 5, p 110-113)"
+  "text": "**DOAC hold times**: For standard-risk procedures hold rivaroxaban, apixaban and edoxaban about 24 h (48 h if CrCl under 50 for rivaroxaban/apixaban) and dabigatran about 48 h (it is 80% renally cleared). DOACs need no bridging. Low-risk procedures (skin biopsy, endoscopy without biopsy, dental work) usually proceed on aspirin or clopidogrel. Otherwise K.J. Lee stops antiplatelets 7-10 days before elective surgery, while current ACCP 2022 guidance stops clopidogrel about 5 days (prasugrel 7) before surgery and often continues aspirin, in coordination with cardiology. (K.J. Lee 12e, Ch 5, p 110-113)"
  },
  {
   "topic": "Hemostasis / Coagulopathy / Antithrombotic Management in ENT",
   "field": "manage",
-  "text": "**Coronary stents and antiplatelet interruption**: Do not interrupt clopidogrel shortly after a stent (the book cites 3 months, with 3-6 months before planned surgery); recently placed stents (within 1 year) are high thrombotic risk, so coordinate with cardiology. Current ACC/AHA guidance generally delays elective surgery at least 6 months after a drug-eluting stent (12 months after ACS) and keeps aspirin through surgery when possible. (K.J. Lee 12e, Ch 5, p 113, 116)"
+  "text": "**Coronary stents and antiplatelet interruption**: Do not interrupt clopidogrel shortly after a stent (K.J. Lee cites 3 months, with 3-6 months before planned surgery); recently placed stents (within 1 year) are high thrombotic risk, so coordinate with cardiology. Current ACC/AHA guidance generally delays elective surgery at least 6 months after a drug-eluting stent (12 months after ACS) and keeps aspirin through surgery when possible. (K.J. Lee 12e, Ch 5, p 113, 116)"
  },
  {
   "topic": "Hemostasis / Coagulopathy / Antithrombotic Management in ENT",
@@ -247,7 +247,7 @@
  {
   "topic": "Facial Pain / Headache vs Rhinogenic Disease",
   "field": "manage",
-  "text": "**Migraine abortive and preventive therapy**: Abortives (triptans, ergots, NSAIDs, combination analgesics, antiemetics) work best within about 15 minutes of onset. Avoid opioids and butalbital as first line and limit OTC analgesic overuse. Prophylaxis is indicated for frequent attacks (more than 2 per month or abortives more than twice weekly), prolonged or disabling attacks, or abortive failure. Options are antiepileptics (topiramate), beta blockers, tricyclics, calcium channel blockers and botulinum toxin (for chronic migraine), and supplements include magnesium, riboflavin and coenzyme Q10. The book predates CGRP-targeted drugs: current AHS guidance adds CGRP monoclonal antibodies for prevention and gepants for acute treatment and prevention. (K.J. Lee 12e, Ch 6, p 121)"
+  "text": "**Migraine abortive and preventive therapy**: Abortives (triptans, ergots, NSAIDs, combination analgesics, antiemetics) work best within about 15 minutes of onset. Avoid opioids and butalbital as first line and limit OTC analgesic overuse. Prophylaxis is indicated for frequent attacks (more than 2 per month or abortives more than twice weekly), prolonged or disabling attacks, or abortive failure. Options are antiepileptics (topiramate), beta blockers, tricyclics, calcium channel blockers and botulinum toxin (for chronic migraine), and supplements include magnesium, riboflavin and coenzyme Q10. K.J. Lee predates CGRP-targeted drugs: current AHS guidance adds CGRP monoclonal antibodies for prevention and gepants for acute treatment and prevention. (K.J. Lee 12e, Ch 6, p 121)"
  },
  {
   "topic": "Facial Pain / Headache vs Rhinogenic Disease",
@@ -712,7 +712,7 @@
  {
   "topic": "Aging Face / Injectables / Resurfacing",
   "field": "workup",
-  "text": "**Peel contraindications**: These include confirmed malignancy (except very superficial BCC), unstable psychiatric status and true allergy. For phenol, add cardiac, hepatic or renal disease. In the book, isotretinoin taken within the prior 6 months contraindicates dermabrasion, because it reduces the pilosebaceous units needed for healing, and some wait a full year before any facial resurfacing. The 2017 ASDS consensus still advises against mechanical dermabrasion on or soon after isotretinoin but found no evidence to delay superficial peels. Telangiectasias and large pores do not improve and may look worse. Nevi can darken. Port-wine stains, hemangiomas and neurofibromas do not respond. (Cummings 7e, Ch 23, p 352-353, 360)"
+  "text": "**Peel contraindications**: These include confirmed malignancy (except very superficial BCC), unstable psychiatric status and true allergy. For phenol, add cardiac, hepatic or renal disease. In Cummings, isotretinoin taken within the prior 6 months contraindicates dermabrasion, because it reduces the pilosebaceous units needed for healing, and some wait a full year before any facial resurfacing. The 2017 ASDS consensus still advises against mechanical dermabrasion on or soon after isotretinoin but found no evidence to delay superficial peels. Telangiectasias and large pores do not improve and may look worse. Nevi can darken. Port-wine stains, hemangiomas and neurofibromas do not respond. (Cummings 7e, Ch 23, p 352-353, 360)"
  },
  {
   "topic": "Aging Face / Injectables / Resurfacing",
@@ -1087,7 +1087,7 @@
  {
   "topic": "Radiation Therapy Principles for Head & Neck Surgeons",
   "field": "physiology",
-  "text": "**Dose to control disease**: subclinical/microscopic disease needs about 50 Gy, positive margins about 60 Gy in this text (current postoperative practice gives about 66 Gy to positive margins or ENE), and large (T3–T4) tumors about 70 Gy or more in 2-Gy fractions. Tumor control probability depends on both dose and the number of clonogens (volume). (Cummings 7e, Ch 75, p 1057)"
+  "text": "**Dose to control disease**: subclinical/microscopic disease needs about 50 Gy, positive margins about 60 Gy in Cummings (current postoperative practice gives about 66 Gy to positive margins or ENE), and large (T3–T4) tumors about 70 Gy or more in 2-Gy fractions. Tumor control probability depends on both dose and the number of clonogens (volume). (Cummings 7e, Ch 75, p 1057)"
  },
  {
   "topic": "Radiation Therapy Principles for Head & Neck Surgeons",
@@ -1557,7 +1557,7 @@
  {
   "topic": "Cochlear Implant Candidacy",
   "field": "workup",
-  "text": "**Pediatric labeled criteria (and the current update)**: The book's FDA framework: children 12-24 months qualify with bilateral *profound* loss and lack of auditory progress with hearing aids, documented by parent questionnaires such as IT-MAIS. Children 2-17 years qualify with bilateral *severe-to-profound* loss and limited aided benefit (word recognition below about 30%). All need no medical contraindication and enrollment in an auditory-oral rehabilitation program. Labeling has since expanded: some devices are now FDA-approved from 9 months, and off-label implantation earlier than that is done for postmeningitic ossification. (Bluestone & Stool 5e, Ch \"Cochlear Implants in Children\", p 549-550)"
+  "text": "**Pediatric labeled criteria (and the current update)**: Bluestone & Stool's FDA framework: children 12-24 months qualify with bilateral *profound* loss and lack of auditory progress with hearing aids, documented by parent questionnaires such as IT-MAIS. Children 2-17 years qualify with bilateral *severe-to-profound* loss and limited aided benefit (word recognition below about 30%). All need no medical contraindication and enrollment in an auditory-oral rehabilitation program. Labeling has since expanded: some devices are now FDA-approved from 9 months, and off-label implantation earlier than that is done for postmeningitic ossification. (Bluestone & Stool 5e, Ch \"Cochlear Implants in Children\", p 549-550)"
  },
  {
   "topic": "Cochlear Implant Candidacy",
@@ -1722,7 +1722,7 @@
  {
   "topic": "Chronic Otitis Media / Cholesteatoma",
   "field": "manage",
-  "text": "**CSOM without cholesteatoma in children**: Pseudomonas was isolated in 38 of 40 children with CSOM, often with S. aureus. Treat in steps: aural toilet with daily suction and a topical quinolone, then add an oral agent, then admit for a parenteral antipseudomonal beta-lactam (ceftazidime, or, when S. aureus is also present, the book's ticarcillin-clavulanate, which is no longer marketed in the US and is usually replaced by piperacillin-tazobactam) with daily aspiration and drops. This usually avoids mastoidectomy. Surgery is reserved for failures, cholesteatoma or complications. Persistent drainage despite this regimen suggests hidden cholesteatoma. (Bluestone & Stool 5e, Ch \"Complications and Sequelae of Otitis Media\", p 784, 830) (Bluestone & Stool 5e, Ch \"Otitis Media and Eustachian Tube Dysfunction\", p 677)"
+  "text": "**CSOM without cholesteatoma in children**: Pseudomonas was isolated in 38 of 40 children with CSOM, often with S. aureus. Treat in steps: aural toilet with daily suction and a topical quinolone, then add an oral agent, then admit for a parenteral antipseudomonal beta-lactam (ceftazidime, or, when S. aureus is also present, Bluestone & Stool's ticarcillin-clavulanate, which is no longer marketed in the US and is usually replaced by piperacillin-tazobactam) with daily aspiration and drops. This usually avoids mastoidectomy. Surgery is reserved for failures, cholesteatoma or complications. Persistent drainage despite this regimen suggests hidden cholesteatoma. (Bluestone & Stool 5e, Ch \"Complications and Sequelae of Otitis Media\", p 784, 830) (Bluestone & Stool 5e, Ch \"Otitis Media and Eustachian Tube Dysfunction\", p 677)"
  },
  {
   "topic": "Tympanic Membrane Perforation",

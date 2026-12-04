@@ -84,6 +84,9 @@
       var list = src.nextElementSibling; if(!list || !list.classList.contains('tt-list')) return;
       var ex = extractCites((src.textContent || '').trim());
       var text = normalizeBoldBoundary(ex.text.trim()); if(!text) return;
+      // v102: a bold label ("**von Willebrand disease subtypes**:") after a finished sentence always starts a new
+      // bullet, even when it begins lowercase, which the sentence splitter would otherwise glue to the line before
+      text = text.replace(/([.!?)\]])[ \t]+(?=\*\*[^*\n]{1,90}\*\*\s*:)/g, '$1\n\n');
       // keep initials such as "K.J. Lee" or "et al." from being read as sentence ends
       text = text.replace(/\b([A-Z])\.([A-Z])\.(?=\s)/g, '$1\uE000$2\uE000').replace(/\bet al\.(?=\s+[a-z(,])/g, 'et al\uE000');
       var pieces = [];
