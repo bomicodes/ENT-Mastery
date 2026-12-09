@@ -25,6 +25,8 @@ SEARCH_ALIASES = {
     "draf-iii-outside-in": ["modified lothrop", "emlp", "draf 3"],
     "t-tube-stent-placement": ["montgomery t tube", "t tube"],
     "stapedotomy": ["stapedectomy", "stapes surgery", "otosclerosis surgery"],
+    "preauricular-sinus-excision": ["preauricular pit", "preauricular sinus", "preauricular cyst", "ear pit",
+                                    "supra-auricular approach"],
 }
 
 

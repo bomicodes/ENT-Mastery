@@ -1,0 +1,125 @@
+{
+  "slug": "preauricular-sinus-excision",
+  "title": "Preauricular Pit / Sinus Excision (Supra-auricular Approach)",
+  "domain": "Pediatric Otolaryngology",
+  "or_family_v190": "pediatric",
+  "linked_topic": "Branchial Cleft Anomalies",
+  "source_label": "Bluestone & Stool 5e (Congenital Cysts and Sinuses of the Head and Neck), Cummings 7e Ch 126, Prasad 1990 and Lam 2001",
+  "indications": "Excise a preauricular sinus that has been infected (especially an abscess or two or more infections), drains chronically, or has formed a cyst. An asymptomatic pit that has never been infected is observed; prophylactic excision is not required. The sinus comes from incomplete fusion of the auricular hillocks of His. The opening usually sits at the anterior margin of the ascending helical crus, and a branching, epithelium-lined tract runs deep to the pit, attaches to the perichondrium of the helical root, and stays superficial to the temporalis fascia, well away from the facial nerve. Operate when the infection is quiet. Treat an active infection first, using aspiration or a small incision placed so the definitive ellipse can include it, rather than a wide incision and drainage that scatters epithelium. Excision soon after a single infection is reported with acceptable recurrence, but practice varies. The supra-auricular (wide local excision) approach is preferred over simple sinectomy because recurrence is much lower: about 3.7% versus 32% in Lam 2001, and about 1% versus 8% in pooled reviews. Before booking, rule out a first branchial cleft anomaly. Its opening is in the concha, the ear canal or below the lobule near the angle of the mandible, and its tract runs through or near the parotid and the facial nerve.",
+  "setup": [
+    "History: number of infections, prior incision and drainage or prior excision (both raise recurrence risk), and whether the side is bilateral; the condition is often familial (autosomal dominant with incomplete penetrance)",
+    "Examine for other anomalies: tags, microtia, cup ear, branchial pits on the neck, dysmorphic features. Confirm the newborn hearing screen was passed; obtain audiology if not, or if branchio-oto-renal features are present",
+    "Renal ultrasound only when the pit is accompanied by other malformations or dysmorphic features, a family history of deafness, auricular or renal malformations, or maternal gestational diabetes; it is not needed for an isolated pit",
+    "General anesthesia for children (local is feasible in a cooperative adult); supine with the head turned, the whole ear and the temporal scalp prepped into the field, hair taped or clipped above the ear",
+    "Lacrimal probes, methylene blue (or isosulfan blue) with a blunt angiocatheter, fine scissors, bipolar, loupes or the microscope"
+  ],
+  "landmarks": [
+    "Pit at the anterior margin of the ascending helical crus",
+    "Perichondrium and cartilage of the helical root, where the tract anchors",
+    "Temporalis (deep temporal) fascia, the deep plane of the dissection",
+    "Superficial temporal artery and vein running anterior to the tract",
+    "Auriculotemporal nerve with the superficial temporal vessels",
+    "Tragus and the anterior incisura (keep the dissection above and in front of the canal)"
+  ],
+  "danger": [
+    "Retained epithelium from a ruptured or incompletely excised branch, the main cause of recurrence",
+    "Superficial temporal vessels anterior to the tract (bleeding, hematoma)",
+    "Frontal branch of the facial nerve in the temporoparietal fascia further anterior; stay posterior to the superficial temporal vessels",
+    "Helical cartilage, where excessive resection or perichondritis distorts the ear",
+    "Misdiagnosed first branchial cleft anomaly, which runs near the facial nerve and parotid"
+  ],
+  "steps": [
+    [
+      "Mark the incision",
+      "Mark an ellipse around the pit, plus any scarred skin or draining point left by earlier infection. Extend the ellipse superiorly and posteriorly into the hairline above the ear (the supra-auricular extension, Prasad 1990). The extension can also be carried behind the ear as an extended postauricular incision. Inject local anesthetic with epinephrine around the field, not into the tract."
+    ],
+    [
+      "Delineate the tract",
+      "Pass a lacrimal probe gently into the pit to show the direction of the main tract. Instill a small volume of methylene blue through a blunt catheter and wipe away any spill. Avoid pressure injection, which ruptures the tract and stains the whole field. Treat the dye as a guide only: wide excision does not rely on finding every stained branch."
+    ],
+    [
+      "Raise the supra-auricular exposure",
+      "Incise the ellipse and its superior extension and elevate the skin anteriorly and posteriorly. Dissect down onto the glistening temporalis fascia above the helical root. This fascia is the deep boundary of the specimen."
+    ],
+    [
+      "Excise en bloc on the temporalis fascia",
+      "Working from the fascia upward, remove the pit, the tract, all its branches and any cyst as one block. Include all the subcutaneous tissue between the temporalis fascia medially and the skin ellipse laterally. The posterior limit is the helical cartilage. The anterior limit is the superficial temporal vessels, which are preserved when possible. Do not chase individual branches with scissors."
+    ],
+    [
+      "Take a cuff of helical perichondrium and cartilage",
+      "The tract is fixed to the perichondrium of the helical root. Excise that perichondrium, with a small sliver of cartilage where the tract adheres, in continuity with the specimen. Leaving it is a classic cause of recurrence. Remove only what is attached so the helical contour is kept."
+    ],
+    [
+      "Inspect the bed",
+      "Check the bed and the specimen under magnification for blue-stained or epithelial remnants, especially toward the tragus and behind the helical root. Excise any remnant. In revision surgery, take all scar in the field down to the fascia."
+    ],
+    [
+      "Hemostasis and closure",
+      "Achieve hemostasis with bipolar, sparing the superficial temporal vessels. Close the dead space with absorbable deep sutures to the fascia, then close the skin in layers. A drain is rarely needed. Apply a light mastoid-style pressure dressing."
+    ],
+    [
+      "Send pathology",
+      "Send the specimen to confirm a squamous-lined sinus. Unexpected adnexal or cartilage elements, or a tract running toward the ear canal, should prompt reconsideration of a first branchial cleft anomaly."
+    ]
+  ],
+  "exit_check": [
+    "Pit, tract, all branches and any cyst removed in one block down to the temporalis fascia, including the attached helical perichondrium",
+    "No residual dye or epithelium in the bed",
+    "Hemostasis secure, dead space closed, helical contour preserved",
+    "Light pressure dressing on"
+  ],
+  "postop": [
+    "Remove the dressing after about 24 to 48 hours; keep the wound clean and dry and check for hematoma",
+    "Return early for swelling, purulent drainage or redness over the helical cartilage (perichondritis)",
+    "Follow up for at least a year: most recurrences present within months as a new pit, discharge or a cyst in the scar",
+    "Recurrence is treated by re-excision with the supra-auricular approach, removing all scar down to the temporalis fascia"
+  ],
+  "complications": {
+    "early": [
+      "Hematoma, especially from superficial temporal vessels",
+      "Wound infection or dehiscence, more likely if operated close to an active infection",
+      "Perichondritis of the helical root",
+      "Temporary numbness of the preauricular skin from auriculotemporal nerve branches"
+    ],
+    "late": [
+      "Recurrence from retained epithelium (much higher after simple sinectomy, prior infection or prior incision and drainage)",
+      "Hypertrophic scar or keloid",
+      "Helical root deformity after excessive cartilage removal",
+      "Frontal branch weakness, rare and only with dissection carried too far anteriorly"
+    ]
+  },
+  "attending_followup": [
+    [
+      "What is the embryologic origin of a preauricular sinus?",
+      "Incomplete fusion of the six auricular hillocks of His, from the first and second branchial arches, which traps ectoderm as a branching, squamous-lined tract."
+    ],
+    [
+      "Why is the supra-auricular approach better than simple sinectomy?",
+      "The tract branches and ruptures easily, so following it with a probe leaves epithelium behind. Wide en bloc excision of all tissue down to the temporalis fascia, with the attached helical perichondrium, removes branches you cannot see. In Lam 2001, recurrence was 3.7% with the supra-auricular approach versus 32% with sinectomy."
+    ],
+    [
+      "How do you tell a preauricular sinus from a first branchial cleft anomaly?",
+      "A preauricular sinus opens at the anterior helical crus and stays superficial to the temporalis fascia, away from the facial nerve. A first cleft anomaly opens in the concha, the ear canal or below the lobule near the angle of the mandible, runs through or near the parotid, and needs a parotidectomy-style approach with facial nerve identification."
+    ],
+    [
+      "Which child with a preauricular pit needs a renal ultrasound?",
+      "One with other malformations or dysmorphic features, a family history of deafness, auricular or renal malformations, or maternal gestational diabetes (Wang 2001). An isolated pit does not need one, but every newborn needs a hearing screen."
+    ],
+    [
+      "A pit plus branchial neck sinuses and hearing loss: what syndrome and workup?",
+      "Branchio-oto-renal syndrome (autosomal dominant, EYA1, SIX1, SIX5). Obtain audiology, temporal bone imaging, renal ultrasound and genetic testing."
+    ],
+    [
+      "When do you operate on an infected sinus?",
+      "Treat the infection first, aspirating an abscess or making a small incision inside the future ellipse. Then excise once the infection is quiet. Some centers report acceptable outcomes with early one-stage excision, but operating on inflamed tissue raises the risk of recurrence and wound problems."
+    ]
+  ],
+  "source_basis": [
+    "Bluestone and Stool's Pediatric Otolaryngology, 5th ed. Congenital Cysts and Sinuses of the Head and Neck (p 1740) and Embryology and Developmental Anatomy of the Ear (p 254, 265-266)",
+    "Cummings Otolaryngology-Head and Neck Surgery, 7th ed. Ch 126 (auricular hillocks and preauricular pits, p 1931)",
+    "Prasad S, Grundfast K, Milmoe G. Management of congenital preauricular pit and sinus tract in children. Laryngoscope. 1990;100(3):320-321",
+    "Lam HC, Soo G, Wormald PJ, van Hasselt CA. Excision of the preauricular sinus: a comparison of two surgical techniques. Laryngoscope. 2001;111(2):317-319",
+    "Bruijnzeel H, van den Aardweg MT, Grolman W, Stegeman I, van der Veen EL. A systematic review on the surgical outcome of preauricular sinus excision techniques. Laryngoscope. 2016;126(7):1535-1544",
+    "Wang RY, Earl DL, Ruder RO, Graham JM Jr. Syndromic ear anomalies and renal ultrasounds. Pediatrics. 2001;108(2):E32 (PMID 11483842)"
+  ]
+}
