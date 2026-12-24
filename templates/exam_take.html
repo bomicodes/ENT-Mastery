@@ -97,7 +97,7 @@
  document.addEventListener('keydown',e=>{
    if(e.target.closest('textarea,input')) return;
    const k=e.key.toUpperCase();
-   if('ABCD'.includes(k)&&k.length===1){const b=document.querySelector(`[data-choice="${k.charCodeAt(0)-65}"]`); if(b) b.click();}
+   if('ABCDE'.includes(k)&&k.length===1){const b=document.querySelector(`[data-choice="${k.charCodeAt(0)-65}"]`); if(b) b.click();}
    if(e.key==='ArrowRight') $('ex-next').click(); if(e.key==='ArrowLeft') $('ex-prev').click(); if(k==='F') $('ex-flag').click();
  });
  const t=$('ex-timer');

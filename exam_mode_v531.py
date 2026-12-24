@@ -18,8 +18,9 @@ import db
 SECONDS_PER_QUESTION = 60
 TIER_GROUPS = {
     "board": ("Board-style", lambda t: t == "Curated board-style"),
+    "recall": ("Rapid recall", lambda t: t == "Rapid recall"),
     "ladder": ("Learning ladder", lambda t: t == "Curated learning ladder"),
-    "chief": ("Chief / call / OR depth", lambda t: t not in ("Curated board-style", "Curated learning ladder")),
+    "chief": ("Chief / call / OR depth", lambda t: t not in ("Curated board-style", "Curated learning ladder", "Rapid recall")),
 }
 
 
@@ -237,7 +238,7 @@ def install_exam_mode_v531(app, data, app_mod=None):
         return render_template("exam_take.html", s=s, qs=qs, remaining=rem, eid=eid)
 
     def _reveal_payload(q):
-        letters = "ABCD"
+        letters = "ABCDE"
         why = q.get("why_wrong") or []
         return {"answer": int(q.get("answer", -1)), "explanation": q.get("explanation", ""),
                 "why_wrong": [[letters[i], w] for i, w in enumerate(why) if i != int(q.get("answer", -1)) and w],
