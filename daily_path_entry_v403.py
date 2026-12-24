@@ -53,6 +53,8 @@ NEW_TOPICS_REFS_V990 = install_new_topics_refs_v990(production.runtime_entry.dat
 GUIDELINE_CURRENCY_V480 = install_guideline_currency_v480(production.runtime_entry.data)
 VIGNETTES_V490 = install_clinical_challenge_vignettes_v490(production.runtime_entry.data, production.runtime_entry.app_mod)
 REWRITES_V491 = install_clinical_challenge_rewrites_v491(production.runtime_entry.data, production.runtime_entry.app_mod)
+from rapid_recall_v1030 import install_rapid_recall_v1030
+RAPID_RECALL_V1030 = install_rapid_recall_v1030(production.runtime_entry.data, production.runtime_entry.app_mod)
 CC_CURVEBALLS_V492 = install_concept_check_curveballs_v492(production.runtime_entry.data)
 STAGING_V500 = install_staging_v500(production.runtime_entry.data, app)
 PROGRESS_RESET_V521 = install_progress_reset_v521(app)

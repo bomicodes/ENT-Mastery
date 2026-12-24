@@ -1,7 +1,7 @@
 {% extends "base.html" %}{% block content %}
 <link rel="stylesheet" href="{{ url_for('static', filename='question_v490.css', v=ASSET_V) }}">
 <link rel="stylesheet" href="{{ url_for('static', filename='exam_v531.css', v=ASSET_V) }}">
-{% set letters = 'ABCD' %}
+{% set letters = 'ABCDE' %}
 <div class="breadcrumb"><a href="/exam">Exam mode</a> / Block {{s.id}} report</div>
 <span class="eyebrow">SCORE REPORT</span>
 <h1>{{pct}}% <span class="ex-h-sub">{{s.correct}} of {{s.total}} correct</span></h1>

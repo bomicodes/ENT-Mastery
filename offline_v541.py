@@ -14,7 +14,7 @@ import random
 import db
 
 PACK_SIZE = 400
-CACHE_VERSION = "entm-v541-20"
+CACHE_VERSION = "entm-v541-21"
 
 SW_JS = r"""
 const CACHE = '%(ver)s';
@@ -103,7 +103,7 @@ def install_offline_v541(app, data, app_mod=None):
             rng.shuffle(pool)
             for x in pool[: int(round(PACK_SIZE * w / total_w))]:
                 chosen.append(x); seen.add(x["id"])
-        letters = "ABCD"
+        letters = "ABCDE"
         items = []
         for x in chosen:
             ans = int(x.get("answer", 0))
