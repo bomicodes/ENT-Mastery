@@ -1,0 +1,607 @@
+[
+ {
+  "slug": "orbital-complications",
+  "title": "Orbital complications of sinusitis",
+  "alt": "Orbital complications of sinusitis: Chandler stages I to V. Key point: Pain or limits with eye movement means at least stage II: the infection has passed the orbital septum.",
+  "region": "Nose and sinuses",
+  "topics": [
+   "Orbital Complications of Sinusitis",
+   "Acute Bacterial Rhinosinusitis"
+  ],
+  "maps": [],
+  "bp3d": true,
+  "w": 1400,
+  "h": 4694,
+  "v": "244dab88"
+ },
+ {
+  "slug": "vocal-fold-layers",
+  "title": "Layers of the true vocal fold",
+  "alt": "Layers of the true vocal fold: Coronal section through the mid-membranous fold. Key point: Stay superficial to the ligament. Injuring it scars the cover to the body and stops the mucosal wave.",
+  "region": "Larynx and airway",
+  "topics": [
+   "Benign Vocal Fold Lesions",
+   "Laryngeal Anatomy",
+   "Reinke Edema",
+   "Vocal Fold Sulcus / Scar",
+   "Stroboscopy Interpretation"
+  ],
+  "maps": [
+   "Laryngeal Framework / Intrinsic Muscles"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1617,
+  "v": "8eec137a"
+ },
+ {
+  "slug": "subglottic-stenosis",
+  "title": "Subglottic stenosis: Cotton-Myer",
+  "alt": "Subglottic stenosis: Cotton-Myer: Percent of lumen area lost (openings drawn to scale). Key point: Grade counts obstruction only. Length, extra sites and an inflamed airway also decide the operation.",
+  "region": "Pediatric",
+  "topics": [
+   "Pediatric Subglottic Stenosis",
+   "Subglottic / Tracheal Stenosis"
+  ],
+  "maps": [
+   "Pediatric Laryngotracheal Airway"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1503,
+  "v": "2b0af2e2"
+ },
+ {
+  "slug": "abr-waves",
+  "title": "ABR waves and where they arise",
+  "alt": "ABR waves and where they arise: Normal adult response to a loud click (schematic tracing). Key point: A long I to V interval suggests a retrocochlear lesion. Wave V is the last to vanish, so it is used for thresholds.",
+  "region": "Ear",
+  "topics": [
+   "Audiologic Electrophysiology / ABR-OAE-ECoG",
+   "Auditory Neuroanatomy / Cochlear Physiology",
+   "Auditory Neuropathy Spectrum Disorder"
+  ],
+  "maps": [
+   "Auditory Pathway — Cochlea to Cortex"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2536,
+  "v": "2438cc45"
+ },
+ {
+  "slug": "pharyngeal-pouches",
+  "title": "Pharyngeal pouches: what they form",
+  "alt": "Pharyngeal pouches: what they form: Third and fourth pouch glands trade places on the way down. Key point: Pouch 3 travels farther, so inferior parathyroids vary more. If one is missing, look along the thymus.",
+  "region": "Pediatric",
+  "topics": [
+   "Congenital Neck Masses",
+   "Primary Hyperparathyroidism"
+  ],
+  "maps": [
+   "Parathyroid Embryology / Ectopic Map"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1547,
+  "v": "014ffb5b"
+ },
+ {
+  "slug": "le-fort",
+  "title": "Le Fort fractures",
+  "alt": "Le Fort fractures: Trace the lines across the midface. Key point: Every Le Fort fracture crosses the pterygoid plates. No pterygoid fracture on CT means it is not a Le Fort.",
+  "region": "Face and trauma",
+  "topics": [
+   "Le Fort / Panfacial Trauma",
+   "Structured Facial Trauma Examination"
+  ],
+  "maps": [
+   "Facial Buttresses / Midface Trauma"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1617,
+  "v": "09a85001"
+ },
+ {
+  "slug": "zmc",
+  "title": "Zygomaticomaxillary complex fracture",
+  "alt": "Zygomaticomaxillary complex fracture: The cheekbone (red) breaks loose at four sutures. Key point: Check alignment at every site before plating. One good site can hide a rotated zygoma. Plate two or more.",
+  "region": "Face and trauma",
+  "topics": [
+   "ZMC / Orbital Trauma"
+  ],
+  "maps": [
+   "Facial Buttresses / Midface Trauma"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1881,
+  "v": "67457a32"
+ },
+ {
+  "slug": "orbital-bones",
+  "title": "Seven bones of the orbit",
+  "alt": "Seven bones of the orbit: Left orbit from the front. Key point: Fixed gaze with normal vision points to the superior orbital fissure. Add vision loss and it is the apex.",
+  "region": "Face and trauma",
+  "topics": [
+   "Orbital Apex Syndrome",
+   "ZMC / Orbital Trauma",
+   "Traumatic Optic Neuropathy and Optic Nerve Decompression",
+   "Orbital Masses and Idiopathic Orbital Inflammation (Proptosis Differential)"
+  ],
+  "maps": [
+   "Orbit — Compartments / Canthi / Lacrimal System"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1810,
+  "v": "f17a512e"
+ },
+ {
+  "slug": "mandible-fractures",
+  "title": "Mandible fracture sites",
+  "alt": "Mandible fracture sites: Match the bite to the break. Key point: The condyle is the most common site in children. Look for it after any fall onto the chin.",
+  "region": "Face and trauma",
+  "topics": [
+   "Mandible Fracture",
+   "Mandibular Biomechanics and Occlusion"
+  ],
+  "maps": [
+   "Mandible / TMJ / Masticator Space"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2256,
+  "v": "faf8f467"
+ },
+ {
+  "slug": "facial-buttresses",
+  "title": "Facial buttresses",
+  "alt": "Facial buttresses: The thick bone that holds plates and screws. Key point: Restore the buttresses and the face follows. A gap under 5 mm can be plated. A larger gap needs bone graft.",
+  "region": "Face and trauma",
+  "topics": [
+   "Le Fort / Panfacial Trauma"
+  ],
+  "maps": [
+   "Facial Buttresses / Midface Trauma"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1768,
+  "v": "68cff77e"
+ },
+ {
+  "slug": "neck-levels",
+  "title": "Neck levels",
+  "alt": "Neck levels: Left neck, front and side view. Key point: Two horizontal lines do most of the work: the hyoid (II to III) and the cricoid (III to IV, and VA to VB).",
+  "region": "Head and neck",
+  "topics": [
+   "Neck Management by Primary Site",
+   "Adult Neck Mass Evaluation"
+  ],
+  "maps": [
+   "Neck Levels / Fascial Compartments",
+   "Lateral Neck Triangles / CN XI / Brachial Plexus"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2163,
+  "v": "5155b7ac"
+ },
+ {
+  "slug": "facial-nerve",
+  "title": "Facial nerve outside the skull",
+  "alt": "Facial nerve outside the skull: Branches are drawn on the surface so you can see them. Key point: The trunk splits inside the parotid. Past the gland, its branches run deep to most of the muscles they supply.",
+  "region": "Thyroid, parathyroid and salivary",
+  "topics": [
+   "Pleomorphic Adenoma / Warthin Tumor",
+   "Salivary Gland Malignancy",
+   "Rhytidectomy (Facelift) and Neck Lift",
+   "Facial Nerve Reanimation"
+  ],
+  "maps": [
+   "Parotid / Facial Nerve Anatomy",
+   "Superficial Face — Vessels / Facial Nerve / SMAS"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2096,
+  "v": "9efa7a95"
+ },
+ {
+  "slug": "front-of-neck-airway",
+  "title": "Front of neck airway",
+  "alt": "Front of neck airway: Know the levels before you need them. Key point: Under about age 11 to 12, use a needle rather than a surgical cricothyrotomy. The membrane is too small.",
+  "region": "Neck spaces and airway emergencies",
+  "topics": [
+   "Adult Tracheotomy: Indications, Timing, Technique and Complications",
+   "ENT Perioperative Anesthesia / Difficult Airway Planning"
+  ],
+  "maps": [
+   "Tracheostomy / Cervical Trachea Anatomy"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2025,
+  "v": "d56a5a60"
+ },
+ {
+  "slug": "thyroid-from-behind",
+  "title": "Thyroid bed from behind",
+  "alt": "Thyroid bed from behind: Recurrent nerves, parathyroids and their artery. Key point: The nerve can cross in front of or behind the inferior thyroid artery, so never use the artery alone to find it.",
+  "region": "Thyroid, parathyroid and salivary",
+  "topics": [
+   "Recurrent Laryngeal Nerve Injury During Thyroidectomy",
+   "Differentiated Thyroid Cancer"
+  ],
+  "maps": [
+   "Thyroid / RLN / EBSLN Anatomy",
+   "Parathyroid Embryology / Ectopic Map"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1913,
+  "v": "968f14d6"
+ },
+ {
+  "slug": "second-branchial-cleft",
+  "title": "Second branchial cleft tract",
+  "alt": "Second branchial cleft tract: The most common branchial anomaly. Key point: A draining pit low in the neck: follow the whole tract up to the tonsil, with stair-step incisions if needed.",
+  "region": "Pediatric",
+  "topics": [
+   "Branchial Cleft Anomalies",
+   "Congenital Neck Masses"
+  ],
+  "maps": [],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2058,
+  "v": "f87fdd8a"
+ },
+ {
+  "slug": "noe-fractures",
+  "title": "Naso-orbitoethmoid fractures",
+  "alt": "Naso-orbitoethmoid fractures: Follow the medial canthal tendon (white). Key point: Orange is the fragment that carries the tendon. Its size decides between a plate and a transnasal wire.",
+  "region": "Face and trauma",
+  "topics": [
+   "NOE Fracture"
+  ],
+  "maps": [],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2376,
+  "v": "2fd6e5ba"
+ },
+ {
+  "slug": "cavernous-sinus",
+  "title": "Cavernous sinus",
+  "alt": "Cavernous sinus: Coronal slice through the pituitary, seen from the front. Key point: CN VI runs inside the sinus, beside the carotid. It is the nerve most often hit in cavernous sinus thrombosis.",
+  "region": "Nose and sinuses",
+  "topics": [
+   "Intracranial Complications of Sinusitis",
+   "Cranial Nerve Examination / Skull Base Localization"
+  ],
+  "maps": [
+   "Sphenoid / Central Skull Base"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1614,
+  "v": "05385024"
+ },
+ {
+  "slug": "chewing-muscles",
+  "title": "Muscles of mastication",
+  "alt": "Muscles of mastication: Four muscles, one nerve: V3. Key point: New trismus with a cancer suggests spread into the pterygoid muscles until imaging shows otherwise.",
+  "region": "Face and trauma",
+  "topics": [
+   "Temporomandibular Joint Disorders",
+   "Mandibular Biomechanics and Occlusion"
+  ],
+  "maps": [
+   "Mandible / TMJ / Masticator Space",
+   "TMJ / Occlusion / Infratemporal Functional Anatomy"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1477,
+  "v": "7d1d32b8"
+ },
+ {
+  "slug": "thyroglossal-duct-cyst",
+  "title": "Thyroglossal duct cyst",
+  "alt": "Thyroglossal duct cyst: Midline slice, patient facing left. Key point: Midline and rises when the tongue sticks out. Ultrasound first: make sure there is a normal thyroid gland.",
+  "region": "Pediatric",
+  "topics": [
+   "Thyroglossal Duct Cyst",
+   "Congenital Neck Masses"
+  ],
+  "maps": [
+   "Tongue Base / Hyoid / Suprahyoid Relationships"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1785,
+  "v": "83175be8"
+ },
+ {
+  "slug": "zenker-vs-killian-jamieson",
+  "title": "Zenker or Killian-Jamieson?",
+  "alt": "Zenker or Killian-Jamieson?: Find the sac relative to the cricopharyngeus. Key point: Cut the cricopharyngeus when you treat a Zenker. Leave it and the pouch tends to come back.",
+  "region": "Larynx and airway",
+  "topics": [
+   "Zenker Diverticulum",
+   "Cricopharyngeal Dysfunction"
+  ],
+  "maps": [
+   "Pharynx / UES / Cervical Esophagus"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1906,
+  "v": "6fe9c842"
+ },
+ {
+  "slug": "bppv-canals",
+  "title": "BPPV: which canal?",
+  "alt": "BPPV: which canal?: Loose crystals settle in the lowest canal. Key point: BPPV lasts seconds and hearing stays normal. New hearing loss or constant vertigo means look for something else.",
+  "region": "Ear",
+  "topics": [
+   "BPPV"
+  ],
+  "maps": [
+   "Vestibular End Organs / Nerve Divisions / Central Pathways",
+   "Cochlea / Vestibule / Semicircular Canal Microanatomy"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2121,
+  "v": "7e148a5a"
+ },
+ {
+  "slug": "nasal-blood-supply",
+  "title": "Blood supply of the nose",
+  "alt": "Blood supply of the nose: Where bleeds start and which vessel feeds them. Key point: The ethmoid arteries come from the internal carotid by way of the ophthalmic. The rest come from the external carotid.",
+  "region": "Nose and sinuses",
+  "topics": [
+   "Epistaxis"
+  ],
+  "maps": [
+   "Sinonasal Lateral Wall / Ostiomeatal Complex",
+   "External Carotid Artery Branches / Major Hemorrhage Anatomy"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2403,
+  "v": "2d195ab9"
+ },
+ {
+  "slug": "vocal-fold-paralysis",
+  "title": "Vocal fold paralysis",
+  "alt": "Vocal fold paralysis: Follow the nerve from the skull base to the chest. Key point: The left nerve is longer, so it fails more often. Always think about the chest: lung, esophagus, aorta.",
+  "region": "Larynx and airway",
+  "topics": [
+   "Unilateral Vocal Fold Paralysis",
+   "Bilateral Vocal Fold Immobility",
+   "Recurrent Laryngeal Nerve Injury During Thyroidectomy"
+  ],
+  "maps": [
+   "Laryngeal Neurovascular Anatomy"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1692,
+  "v": "2fffd68d"
+ },
+ {
+  "slug": "keros-types",
+  "title": "Keros classification",
+  "alt": "Keros classification: How far the cribriform plate sits below the ethmoid roof. Key point: The lateral lamella (red) is the thinnest bone here. A deep fossa leaves more of it exposed to your instruments.",
+  "region": "Nose and sinuses",
+  "topics": [
+   "Nasal Anatomy for Endoscopy",
+   "CSF Rhinorrhea"
+  ],
+  "maps": [
+   "Ethmoid Skull Base / Lateral Lamella / AEA"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2026,
+  "v": "ee0a9fe9"
+ },
+ {
+  "slug": "local-flaps",
+  "title": "Local flaps",
+  "alt": "Local flaps: Four ways to move nearby skin into a defect. Key point: Rotation and transposition flaps turn on a pivot. The forehead flap crosses normal skin and needs two stages.",
+  "region": "Face and trauma",
+  "topics": [
+   "Local Flap Reconstruction",
+   "Mohs Defect Reconstruction"
+  ],
+  "maps": [],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2142,
+  "v": "8c84aeaa"
+ },
+ {
+  "slug": "skull-base-foramina",
+  "title": "Skull base foramina",
+  "alt": "Skull base foramina: What runs through each hole. Key point: IX, X and XI out but XII spared points to the jugular foramen, because XII has its own canal.",
+  "region": "Nose and sinuses",
+  "topics": [
+   "Cranial Nerve Examination / Skull Base Localization",
+   "Vernet Syndrome (Jugular Foramen Syndrome)",
+   "Lateral Skull-Base Tumor Framework"
+  ],
+  "maps": [
+   "Anterior / Central Cranial Base Foramina",
+   "Jugular Foramen / Hypoglossal Canal / Lower Cranial Nerves"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2156,
+  "v": "34ada7cf"
+ },
+ {
+  "slug": "deep-neck-spaces",
+  "title": "Deep neck spaces",
+  "alt": "Deep neck spaces: Seven spaces on one slice. Key point: Spread to the chest can be silent. Scan into the upper chest, and scan it all if pus reaches the thoracic inlet.",
+  "region": "Neck spaces and airway emergencies",
+  "topics": [
+   "Deep Neck Space Infection",
+   "Peritonsillar Abscess",
+   "Pediatric Deep Neck Infection"
+  ],
+  "maps": [
+   "Parapharyngeal / Retropharyngeal Spaces",
+   "Mediastinal Continuity of Deep Neck Spaces",
+   "Mandible / TMJ / Masticator Space"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1916,
+  "v": "a3be98bd"
+ },
+ {
+  "slug": "submandibular-triangle",
+  "title": "Submandibular gland surgery",
+  "alt": "Submandibular gland surgery: Three nerves to protect. Key point: Top to bottom on the hyoglossus: lingual nerve, duct, XII. XII and the facial artery pass deep to the digastric.",
+  "region": "Thyroid, parathyroid and salivary",
+  "topics": [
+   "Sialolithiasis"
+  ],
+  "maps": [
+   "Submandibular Triangle / Floor of Mouth",
+   "Hypoglossal Nerve / HNS Surgical Anatomy"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1852,
+  "v": "931fb9f3"
+ },
+ {
+  "slug": "carotid-body-vs-vagal",
+  "title": "Carotid body or vagal tumor?",
+  "alt": "Carotid body or vagal tumor?: Look at what happens to the two carotids. Key point: Splayed carotids suggest a carotid body tumor. Carotids pushed forward together suggest a vagal tumor.",
+  "region": "Head and neck",
+  "topics": [
+   "Carotid Body Paraganglioma",
+   "Parapharyngeal Space Tumor",
+   "Glomus Tumor / Paraganglioma"
+  ],
+  "maps": [
+   "Vagus / Sympathetic Chain / Carotid Space"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1619,
+  "v": "b65ca024"
+ },
+ {
+  "slug": "glottic-cancer-t-stage",
+  "title": "Glottic cancer T stage",
+  "alt": "Glottic cancer T stage: Ask two things: does the fold move, and is cartilage involved. Key point: A fixed fold is at least T3. Tumor through the outer cortex of the thyroid cartilage is T4a.",
+  "region": "Head and neck",
+  "topics": [
+   "Glottic Cancer",
+   "Laryngeal SCC"
+  ],
+  "maps": [],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2264,
+  "v": "5e209b63"
+ },
+ {
+  "slug": "ostiomeatal-complex",
+  "title": "Sinus drainage",
+  "alt": "Sinus drainage: One small gap drains three sinuses. Key point: Mucus always travels to the natural ostium, so surgery has to open that one. Mucus can loop through a second hole.",
+  "region": "Nose and sinuses",
+  "topics": [
+   "Nasal Anatomy for Endoscopy",
+   "CRSsNP",
+   "CRS Phenotyping"
+  ],
+  "maps": [
+   "Sinonasal Lateral Wall / Ostiomeatal Complex"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1825,
+  "v": "9b761bdb"
+ },
+ {
+  "slug": "tracheostomy-vs-laryngectomy",
+  "title": "Tracheostomy or laryngectomy?",
+  "alt": "Tracheostomy or laryngectomy?: Ask this first in any neck-breather emergency. Key point: You cannot oxygenate a laryngectomy patient through the mouth. If unsure, give oxygen to both face and neck.",
+  "region": "Neck spaces and airway emergencies",
+  "topics": [
+   "Tracheostomy Emergency",
+   "TEP and Alaryngeal Speech"
+  ],
+  "maps": [
+   "Tracheostomy / Cervical Trachea Anatomy"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1794,
+  "v": "b87c4a0c"
+ },
+ {
+  "slug": "internal-auditory-canal",
+  "title": "Internal auditory canal",
+  "alt": "Internal auditory canal: Four nerves, four quadrants. Key point: Bill’s bar separates the facial nerve from the superior vestibular nerve. It is how you find VII safely.",
+  "region": "Ear",
+  "topics": [
+   "Vestibular Schwannoma",
+   "Ablative and Hearing-Preserving Vestibular Surgery (Labyrinthectomy, Vestibular Neurectomy)",
+   "Facial Paralysis"
+  ],
+  "maps": [
+   "IAC / CPA / Labyrinth Relationships",
+   "Translabyrinthine Approach Corridor"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1997,
+  "v": "21bcfc41"
+ },
+ {
+  "slug": "middle-ear",
+  "title": "Middle ear and ossicles",
+  "alt": "Middle ear and ossicles: Landmarks you see after lifting the eardrum. Key point: The long process of the incus erodes most often, so always check the incudostapedial joint.",
+  "region": "Ear",
+  "topics": [
+   "Ossicular Discontinuity",
+   "Chronic Otitis Media / Cholesteatoma",
+   "Otosclerosis / Stapes Fixation",
+   "Temporal Bone Anatomy"
+  ],
+  "maps": [
+   "Middle Ear / Ossicular Anatomy"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2133,
+  "v": "195566cb"
+ },
+ {
+  "slug": "temporal-bone-fracture",
+  "title": "Temporal bone fractures",
+  "alt": "Temporal bone fractures: Did the break go through the inner ear. Key point: Capsule status predicts hearing loss, facial palsy and CSF leak better than longitudinal or transverse.",
+  "region": "Ear",
+  "topics": [
+   "Temporal Bone Fracture"
+  ],
+  "maps": [
+   "Temporal Bone Surgical Map"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1594,
+  "v": "1e1dcbf4"
+ }
+]
