@@ -4,6 +4,8 @@
 <p class="lede">Use each module as a pre-op orientation exercise. Images are shown only when the source actually matches the anatomy; otherwise the module stays text-first rather than displaying a misleading placeholder.</p>
 {% include "anatomy_cases_index_v510.html" ignore missing %}
 
+<link rel="stylesheet" href="{{ url_for('static', filename='pictures_v1040.css', v=ASSET_V) }}">
+<p class="tb-links"><a href="#pictures">Labeled pictures ({{picture_total_v1040|default(0)}})</a></p>
 <div class="card anatomy-howto">
   <div>
     <span class="step-num">1</span>
@@ -25,6 +27,8 @@
   <span id="anatCount"></span>
 </div>
 
+{% include "_picture_gallery_v1040.html" %}
+
 {% for region,items in regions.items() %}
 <section class="anatomy-region" data-region="{{region}}">
   <div class="section-head">
@@ -43,6 +47,7 @@
           <h3>{{x.topic}}</h3>
         </div>
       </div>
+{% set pics = map_pictures_v1040(x.topic) if map_pictures_v1040 is defined else [] %}{% if pics %}{% include "_pictures_v1040.html" %}{% endif %}
 {% if x.anatomy_visual_status in ('verified_classical_plate', 'verified_open_access_photo') and x.image_url %}
       <figure class="anatomy-source-figure">
         <img src="{{x.image_url}}" alt="{{x.topic}} anatomy source plate" loading="lazy" referrerpolicy="no-referrer"

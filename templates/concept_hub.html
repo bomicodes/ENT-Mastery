@@ -16,6 +16,8 @@
   <a href="/curriculum/depth">Browse Deep Curriculum</a>
 </div>
 
+{% set pics = concept_pictures_v1040(topic) if concept_pictures_v1040 is defined else [] %}{% if pics %}<link rel="stylesheet" href="{{ url_for('static', filename='pictures_v1040.css', v=ASSET_V) }}">{% include "_pictures_v1040.html" %}{% endif %}
+
 {% if prerequisites %}
 <div class="card concept-prereqs"><b>Learn first</b>{% for p in prerequisites %}<a href="/concept?domain={{domain|urlencode}}&topic={{p|urlencode}}">{{p}}</a>{% endfor %}</div>
 {% endif %}

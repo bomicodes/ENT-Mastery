@@ -1,0 +1,16 @@
+{% if picture_groups_v1040 %}
+<section class="pic-gallery-v1040" id="pictures">
+  <div class="section-head"><h2>Labeled pictures</h2><span>{{picture_total_v1040}} pictures</span></div>
+  {% for region, pics in picture_groups_v1040.items() %}
+  <h3>{{region}}</h3>
+  <div class="pic-grid-v1040">
+    {% for p in pics %}
+    <article class="card">
+      <a href="{{ url_for('static', filename='pictures/' ~ p.slug ~ '.webp', v=p.v) }}" target="_blank" rel="noopener"><img src="{{ url_for('static', filename='pictures/' ~ p.slug ~ '_t.webp', v=p.v) }}" width="360" height="300" alt="" loading="lazy" decoding="async"><b>{{p.title}}</b></a>
+      {% if p.links %}<a class="pic-topic" href="/concept?domain={{p.links[0].domain|urlencode}}&topic={{p.links[0].topic|urlencode}}">Topic: {{p.links[0].topic}}</a>{% endif %}
+    </article>
+    {% endfor %}
+  </div>
+  {% endfor %}
+</section>
+{% endif %}
