@@ -603,5 +603,172 @@
   "w": 1400,
   "h": 1594,
   "v": "1e1dcbf4"
+ },
+ {
+  "slug": "facial-nerve-temporal-bone",
+  "title": "Facial nerve in the temporal bone",
+  "alt": "Facial nerve in the temporal bone: Four segments, two turns. Key point: Swelling in Bell palsy chokes the nerve at the entrance to the labyrinthine segment, its tightest point.",
+  "region": "Ear",
+  "topics": [
+   "Facial Paralysis",
+   "Temporal Bone Anatomy",
+   "Facial Nerve Schwannoma"
+  ],
+  "maps": [
+   "Facial Nerve — Intratemporal Course"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1930,
+  "v": "2af4d215"
+ },
+ {
+  "slug": "attic-cholesteatoma",
+  "title": "Attic cholesteatoma",
+  "alt": "Attic cholesteatoma: Where it starts and what it eats. Key point: On coronal CT, a blunted scutum with soft tissue lateral to the ossicles is the classic look.",
+  "region": "Ear",
+  "topics": [
+   "Chronic Otitis Media / Cholesteatoma"
+  ],
+  "maps": [
+   "Middle Ear / Ossicular Anatomy"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1444,
+  "v": "1fcc1537"
+ },
+ {
+  "slug": "superior-canal-dehiscence",
+  "title": "Superior canal dehiscence",
+  "alt": "Superior canal dehiscence: A third window in the inner ear. Key point: An air-bone gap with normal reflexes is a third window until proven otherwise. Check before any stapes surgery.",
+  "region": "Ear",
+  "topics": [
+   "Superior Canal Dehiscence"
+  ],
+  "maps": [
+   "Middle Cranial Fossa Approach Corridor"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 2011,
+  "v": "9e726427"
+ },
+ {
+  "slug": "draf-procedures",
+  "title": "Draf frontal sinusotomy",
+  "alt": "Draf frontal sinusotomy: How much of the frontal floor comes out. Key point: Bare drilled bone scars shut. IIA re-narrows far less than IIB, so save IIB for special cases.",
+  "region": "Nose and sinuses",
+  "topics": [
+   "Frontal Recess / Frontal Sinus"
+  ],
+  "maps": [
+   "Frontal Recess Anatomy"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1844,
+  "v": "570514d8"
+ },
+ {
+  "slug": "midline-nasal-masses",
+  "title": "Midline nasal masses in children",
+  "alt": "Midline nasal masses in children: Dermoid, glioma or encephalocele. Key point: Never biopsy a midline nasal mass before imaging. It may be open to the brain.",
+  "region": "Pediatric",
+  "topics": [
+   "Nasal Dermoid Cyst",
+   "Neonatal Nasal Obstruction and Congenital Nasal Masses"
+  ],
+  "maps": [],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1374,
+  "v": "6784852c"
+ },
+ {
+  "slug": "tracheoesophageal-fistula",
+  "title": "Tracheoesophageal fistula",
+  "alt": "Tracheoesophageal fistula: Gross types A to E. Key point: With a gap, the feeding tube coils in the chest. Gas in the stomach means a fistula to the lower esophagus.",
+  "region": "Pediatric",
+  "topics": [
+   "Tracheoesophageal Fistula and Esophageal Atresia",
+   "Pediatric Aspiration"
+  ],
+  "maps": [],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1508,
+  "v": "8744d77c"
+ },
+ {
+  "slug": "laryngeal-cleft",
+  "title": "Laryngeal cleft",
+  "alt": "Laryngeal cleft: Benjamin-Inglis types I to IV. Key point: You can miss it by just looking. Feel between the arytenoids with a probe under anesthesia.",
+  "region": "Pediatric",
+  "topics": [
+   "Laryngotracheal Cleft",
+   "Pediatric Aspiration"
+  ],
+  "maps": [
+   "Pediatric Laryngotracheal Airway"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1535,
+  "v": "c3d1446e"
+ },
+ {
+  "slug": "laryngeal-muscles",
+  "title": "Muscles that move the vocal folds",
+  "alt": "Muscles that move the vocal folds: One opens, the rest close or tense. Key point: Lose both recurrent nerves and nothing opens the airway. Lose the external branch and the high notes go.",
+  "region": "Larynx and airway",
+  "topics": [
+   "Laryngeal Anatomy",
+   "Bilateral Vocal Fold Immobility",
+   "External Branch of the Superior Laryngeal Nerve Injury",
+   "Unilateral Vocal Fold Paralysis"
+  ],
+  "maps": [
+   "Laryngeal Framework / Intrinsic Muscles",
+   "Superior Laryngeal Nerve / Cricothyroid Space"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1830,
+  "v": "72f3c327"
+ },
+ {
+  "slug": "vascular-rings",
+  "title": "Vascular rings and slings",
+  "alt": "Vascular rings and slings: Vessels that squeeze the airway. Key point: Only the sling dents the front of the esophagus. It often comes with complete tracheal rings, so scope the airway.",
+  "region": "Pediatric",
+  "topics": [
+   "Vascular Rings, Pulmonary Artery Sling and Congenital Tracheal Stenosis",
+   "Tracheomalacia / Bronchomalacia"
+  ],
+  "maps": [],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1876,
+  "v": "e7747feb"
+ },
+ {
+  "slug": "nasal-cartilage-l-strut",
+  "title": "Nasal cartilages and the L-strut",
+  "alt": "Nasal cartilages and the L-strut: What to keep when you take septum. Key point: Take too much and the middle of the nose sinks. Keep the L, and keep it joined at the keystone.",
+  "region": "Face and trauma",
+  "topics": [
+   "Septal Deviation",
+   "Functional Nasal Obstruction",
+   "Rhinoplasty Tip Mechanics",
+   "Open Rhinoplasty Fundamentals"
+  ],
+  "maps": [
+   "Nasal Support / Valve Anatomy"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1484,
+  "v": "d385fb84"
  }
 ]
