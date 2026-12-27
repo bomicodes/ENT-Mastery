@@ -770,5 +770,175 @@
   "w": 1400,
   "h": 1536,
   "v": "85a60e7b"
+ },
+ {
+  "slug": "facial-recess",
+  "title": "Facial recess for cochlear implant",
+  "alt": "Facial recess for cochlear implant: The window between two nerves. Key point: Thin the ear canal wall first, and start just below the incus, where the recess is widest.",
+  "region": "Ear",
+  "topics": [
+   "Cochlear Implant Candidacy",
+   "Cochlear Implant Failure / Revision"
+  ],
+  "maps": [
+   "Facial Nerve — Intratemporal Course",
+   "Temporal Bone Surgical Map"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 2049,
+  "v": "fc9baae1"
+ },
+ {
+  "slug": "mastoidectomy-landmarks",
+  "title": "Mastoidectomy landmarks",
+  "alt": "Mastoidectomy landmarks: Find each border before you go deep. Key point: Körner septum can fool you. If you hit a hard plate and see no lateral canal, you are not in the antrum yet.",
+  "region": "Ear",
+  "topics": [
+   "Acute Mastoiditis / Petrous Apicitis",
+   "Temporal Bone Anatomy",
+   "Chronic Otitis Media / Cholesteatoma"
+  ],
+  "maps": [
+   "Temporal Bone Surgical Map"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 2046,
+  "v": "18aeeedb"
+ },
+ {
+  "slug": "cleft-palate-muscles",
+  "title": "Cleft palate muscles",
+  "alt": "Cleft palate muscles: Why the repair is about muscle, not just the hole. Key point: Expect ear trouble. The tensor works poorly, so nearly all of these children get middle ear fluid.",
+  "region": "Pediatric",
+  "topics": [
+   "Cleft Lip / Palate — ENT Surgical Fundamentals",
+   "Velopharyngeal Insufficiency",
+   "Cleft / Craniofacial Otologic-Airway Care"
+  ],
+  "maps": [
+   "Cleft Palate Levator Sling / Tensor / Eustachian Tube",
+   "Eustachian Tube / Tensor–Levator Relationships"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1500,
+  "v": "fa31b50e"
+ },
+ {
+  "slug": "choanal-atresia",
+  "title": "Choanal atresia",
+  "alt": "Choanal atresia: A blocked back door of the nose. Key point: If a 6 French catheter will not pass, think choanal atresia. If it is both sides, look for CHARGE.",
+  "region": "Pediatric",
+  "topics": [
+   "Choanal Atresia",
+   "Neonatal Nasal Obstruction and Congenital Nasal Masses"
+  ],
+  "maps": [],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2387,
+  "v": "e852e347"
+ },
+ {
+  "slug": "laryngomalacia",
+  "title": "Laryngomalacia",
+  "alt": "Laryngomalacia: Three ways the inlet collapses on a breath in. Key point: Most babies outgrow it by 18 to 24 months. Operate for poor weight gain, apnea or blue spells.",
+  "region": "Pediatric",
+  "topics": [
+   "Laryngomalacia",
+   "Pediatric Stridor Evaluation and Bacterial Tracheitis"
+  ],
+  "maps": [
+   "Pediatric Laryngotracheal Airway"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1838,
+  "v": "6009ea3d"
+ },
+ {
+  "slug": "frontal-sinus-fracture",
+  "title": "Frontal sinus fractures",
+  "alt": "Frontal sinus fractures: Three questions: anterior table, posterior table, outflow tract. Key point: A mucocele can show up years later, most often after outflow injury. These patients need long follow-up.",
+  "region": "Face and trauma",
+  "topics": [
+   "Frontal Sinus Fracture"
+  ],
+  "maps": [
+   "Facial Buttresses / Midface Trauma",
+   "Frontal Recess Anatomy"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1540,
+  "v": "bf5334be"
+ },
+ {
+  "slug": "parapharyngeal-tumors",
+  "title": "Parapharyngeal space tumors",
+  "alt": "Parapharyngeal space tumors: Find the carotid, then name the tumor. Key point: Image before any needle or biopsy. A smooth bulge behind the tonsil may be a vascular tumor.",
+  "region": "Head and neck",
+  "topics": [
+   "Parapharyngeal Space Tumor"
+  ],
+  "maps": [
+   "Parapharyngeal / Retropharyngeal Spaces"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1544,
+  "v": "a174fef8"
+ },
+ {
+  "slug": "free-flap-donor-sites",
+  "title": "Free flap donor sites",
+  "alt": "Free flap donor sites: Which artery, what tissue, what to check. Key point: If the peroneal artery is the main supply to the foot, do not take the fibula. Always leave 6 cm at the ankle.",
+  "region": "Head and neck",
+  "topics": [
+   "Free and Regional Flap Donor Sites for Head and Neck Reconstruction",
+   "Reconstruction Selection After Head & Neck Ablation"
+  ],
+  "maps": [
+   "Free-Flap Recipient Vessels / Reconstructive Neck"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1830,
+  "v": "7748def7"
+ },
+ {
+  "slug": "hypoglossal-nerve-stimulator",
+  "title": "Hypoglossal nerve stimulator",
+  "alt": "Hypoglossal nerve stimulator: Where the cuff goes, and who qualifies. Key point: Complete circular collapse at the palate predicts failure. That is what the sleep endoscopy looks for.",
+  "region": "Sleep",
+  "topics": [
+   "Down Syndrome Pediatric HNS"
+  ],
+  "maps": [
+   "Hypoglossal Nerve / HNS Surgical Anatomy"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1671,
+  "v": "516476e3"
+ },
+ {
+  "slug": "microtia",
+  "title": "Microtia",
+  "alt": "Microtia: Grades and ways to rebuild the ear. Key point: Test hearing first. Both ears affected means a bone conduction device early, long before ear surgery.",
+  "region": "Pediatric",
+  "topics": [
+   "Microtia / Aural Atresia",
+   "Auricular Reconstruction"
+  ],
+  "maps": [
+   "Auricular Framework / Microtia Reconstruction Anatomy"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1848,
+  "v": "1a90fc3f"
  }
 ]
