@@ -12,7 +12,7 @@
   "bp3d": true,
   "w": 1400,
   "h": 4694,
-  "v": "244dab88"
+  "v": "96de4b84"
  },
  {
   "slug": "vocal-fold-layers",
@@ -117,7 +117,7 @@
   "bp3d": true,
   "w": 1400,
   "h": 1881,
-  "v": "67457a32"
+  "v": "913dba99"
  },
  {
   "slug": "orbital-bones",
@@ -224,7 +224,7 @@
   "bp3d": true,
   "w": 1400,
   "h": 2025,
-  "v": "d56a5a60"
+  "v": "927e4e93"
  },
  {
   "slug": "thyroid-from-behind",
@@ -242,7 +242,7 @@
   "bp3d": true,
   "w": 1400,
   "h": 1913,
-  "v": "968f14d6"
+  "v": "a8a89e5e"
  },
  {
   "slug": "second-branchial-cleft",
@@ -357,7 +357,7 @@
   "bp3d": true,
   "w": 1400,
   "h": 2121,
-  "v": "7e148a5a"
+  "v": "c5051775"
  },
  {
   "slug": "nasal-blood-supply",
@@ -443,7 +443,7 @@
   "bp3d": true,
   "w": 1400,
   "h": 2156,
-  "v": "34ada7cf"
+  "v": "35507e50"
  },
  {
   "slug": "deep-neck-spaces",
@@ -480,7 +480,7 @@
   "bp3d": true,
   "w": 1400,
   "h": 1852,
-  "v": "931fb9f3"
+  "v": "ab9a1bda"
  },
  {
   "slug": "carotid-body-vs-vagal",
@@ -498,7 +498,7 @@
   "bp3d": true,
   "w": 1400,
   "h": 1619,
-  "v": "b65ca024"
+  "v": "66ea9ed1"
  },
  {
   "slug": "glottic-cancer-t-stage",
@@ -586,7 +586,7 @@
   "bp3d": true,
   "w": 1400,
   "h": 2133,
-  "v": "195566cb"
+  "v": "5dcbf396"
  },
  {
   "slug": "temporal-bone-fracture",
@@ -769,6 +769,6 @@
   "bp3d": true,
   "w": 1400,
   "h": 1484,
-  "v": "8bedbb07"
+  "v": "76963427"
  }
 ]
