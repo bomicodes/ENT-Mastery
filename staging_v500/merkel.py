@@ -1,5 +1,6 @@
 SITE = {
     "slug": "merkel-cell",
+    "topics": ["Merkel Cell Carcinoma"],
     "name": "Merkel Cell Carcinoma",
     "group": "Skin",
     "order": 210,

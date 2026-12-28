@@ -1,5 +1,6 @@
 SITE = {
     "slug": "thyroid-anaplastic",
+    "topics": ["Anaplastic Thyroid Cancer"],
     "name": "Thyroid: Anaplastic Carcinoma",
     "group": "Salivary & thyroid",
     "order": 120,

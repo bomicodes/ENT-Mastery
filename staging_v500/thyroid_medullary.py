@@ -1,5 +1,6 @@
 SITE = {
     "slug": "thyroid-medullary",
+    "topics": ["Medullary Thyroid Cancer"],
     "name": "Thyroid: Medullary Carcinoma",
     "group": "Salivary & thyroid",
     "order": 130,

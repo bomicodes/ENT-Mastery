@@ -1,5 +1,6 @@
 SITE = {
     "slug": "unknown-primary",
+    "topics": ["Unknown Primary with Cervical Metastasis"],
     "name": "Cervical Nodes & Unknown Primary",
     "group": "Neck",
     "order": 20,

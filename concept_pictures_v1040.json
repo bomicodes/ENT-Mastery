@@ -187,7 +187,10 @@
   "bp3d": true,
   "w": 1400,
   "h": 2163,
-  "v": "5155b7ac"
+  "v": "5155b7ac",
+  "staging": [
+   "neck-nodes|Reference: neck levels (I-VII)"
+  ]
  },
  {
   "slug": "facial-nerve",
@@ -513,7 +516,10 @@
   "bp3d": true,
   "w": 1400,
   "h": 2264,
-  "v": "5e209b63"
+  "v": "5e209b63",
+  "staging": [
+   "larynx|Glottis"
+  ]
  },
  {
   "slug": "ostiomeatal-complex",
@@ -1071,7 +1077,10 @@
   "bp3d": false,
   "w": 1400,
   "h": 2532,
-  "v": "28af9b27"
+  "v": "28af9b27",
+  "staging": [
+   "oral-cavity|T"
+  ]
  },
  {
   "slug": "sialendoscopy",
@@ -1122,7 +1131,169 @@
   "h": 1488,
   "v": "c462905f",
   "staging": [
-   "oropharynx"
+   "oropharynx|N:hpv"
   ]
+ },
+ {
+  "slug": "thyroid-nodule-tirads",
+  "title": "Thyroid nodule: ACR TI-RADS",
+  "alt": "Thyroid nodule: ACR TI-RADS: Add the points, then use the size. Key point: A spongiform nodule stops at TR1. Do not add points for its margin, shape or bright spots.",
+  "region": "Thyroid, parathyroid and salivary",
+  "topics": [
+   "Thyroid Nodule"
+  ],
+  "maps": [
+   "Thyroid / RLN / EBSLN Anatomy"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1965,
+  "v": "fb96ab99"
+ },
+ {
+  "slug": "laryngectomy-types",
+  "title": "Laryngectomy types",
+  "alt": "Laryngectomy types: What each operation takes and what must stay. Key point: One working cricoarytenoid unit is the price of entry. Check lung reserve first: early aspiration is common.",
+  "region": "Head and neck",
+  "topics": [
+   "Laryngeal Preservation Decision",
+   "Supraglottic Cancer",
+   "Laryngeal SCC"
+  ],
+  "maps": [
+   "Laryngeal Framework / Intrinsic Muscles"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 2420,
+  "v": "2dad33c8",
+  "staging": [
+   "larynx|treatment"
+  ]
+ },
+ {
+  "slug": "neck-dissection-types",
+  "title": "Neck dissection types",
+  "alt": "Neck dissection types: Three structures define the name. Key point: Type I spares one (XI), type II spares two (add IJV), type III spares all three (add SCM).",
+  "region": "Head and neck",
+  "topics": [
+   "Neck Management by Primary Site"
+  ],
+  "maps": [
+   "Neck Levels / Fascial Compartments",
+   "Lateral Neck Triangles / CN XI / Brachial Plexus"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2207,
+  "v": "8c97b235",
+  "staging": [
+   "neck-nodes|treatment"
+  ]
+ },
+ {
+  "slug": "facial-reanimation",
+  "title": "Facial reanimation",
+  "alt": "Facial reanimation: Time since injury picks the operation. Key point: Protect the eye first. Then ask: is there a near stump, and is the muscle still alive?",
+  "region": "Face and trauma",
+  "topics": [
+   "Facial Nerve Reanimation",
+   "Facial Paralysis"
+  ],
+  "maps": [
+   "Superficial Face — Vessels / Facial Nerve / SMAS"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2469,
+  "v": "bac43cd4"
+ },
+ {
+  "slug": "orbital-blowout",
+  "title": "Orbital floor blowout",
+  "alt": "Orbital floor blowout: Open defect versus trapdoor. Key point: Entrapment or a persistent oculocardiac reflex is an emergency. Do not wait for the swelling to settle.",
+  "region": "Face and trauma",
+  "topics": [
+   "ZMC / Orbital Trauma"
+  ],
+  "maps": [
+   "Orbit — Compartments / Canthi / Lacrimal System"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1802,
+  "v": "866b7791"
+ },
+ {
+  "slug": "inner-ear-malformations",
+  "title": "Inner ear malformations",
+  "alt": "Inner ear malformations: The earlier growth stops, the less there is. Key point: Always image the cochlear nerve before an implant. Wide aqueduct: think Pendred, and avoid head trauma.",
+  "region": "Ear",
+  "topics": [
+   "Congenital Inner-Ear Malformations",
+   "Cochlear Implant Candidacy"
+  ],
+  "maps": [
+   "Cochlea / Vestibule / Semicircular Canal Microanatomy"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1876,
+  "v": "12d4f47e"
+ },
+ {
+  "slug": "glomus-ear",
+  "title": "Glomus tumors of the ear",
+  "alt": "Glomus tumors of the ear: Fisch classes follow the bone. Key point: Before any biopsy, look at the bone over the jugular bulb. Intact is tympanicum. Eroded is jugulare.",
+  "region": "Ear",
+  "topics": [
+   "Glomus Tumor / Paraganglioma"
+  ],
+  "maps": [
+   "Jugular Foramen / Hypoglossal Canal / Lower Cranial Nerves",
+   "Middle Ear / Ossicular Anatomy"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 2555,
+  "v": "2b62ac52"
+ },
+ {
+  "slug": "sinus-ct-close",
+  "title": "Sinus CT: danger spots before surgery",
+  "alt": "Sinus CT: danger spots before surgery: CLOSE, one letter at a time. Key point: Never twist off a sphenoid septum before you know where it ends. It may end on the carotid.",
+  "region": "Nose and sinuses",
+  "topics": [
+   "Nasal Anatomy for Endoscopy"
+  ],
+  "maps": [
+   "Ethmoid Skull Base / Lateral Lamella / AEA",
+   "Sphenoid / Central Skull Base"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 2861,
+  "v": "3c7adcdd"
+ },
+ {
+  "slug": "vocal-fold-lesions",
+  "title": "Vocal fold lesions",
+  "alt": "Vocal fold lesions: Side, position and surface give it away. Key point: Nodules sit where the front third meets the middle third. Granulomas sit on the vocal process at the back.",
+  "region": "Larynx and airway",
+  "topics": [
+   "Benign Vocal Fold Lesions",
+   "Vocal Fold Nodules",
+   "Vocal Fold Polyp / Cyst",
+   "Reinke Edema",
+   "Vocal Process Granuloma",
+   "Recurrent Respiratory Papillomatosis"
+  ],
+  "maps": [
+   "Laryngeal Framework / Intrinsic Muscles"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1874,
+  "v": "70fd768a"
  }
 ]

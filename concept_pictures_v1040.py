@@ -36,6 +36,8 @@ def install_concept_pictures_v1040(data, app_mod, app):
         for t in p["maps"]:
             by_map.setdefault(t, []).append(p)
         groups.setdefault(p["region"], []).append(p)
+        # "larynx|Glottis" = on /staging/larynx, right under the table with that title.
+        # Other slots: T, N, N:<system key>, treatment.
         for t in p.get("staging", []):
             by_staging.setdefault(t, []).append(p)
     # Lead with the picture that names this topic first in its own list.
@@ -44,7 +46,7 @@ def install_concept_pictures_v1040(data, app_mod, app):
     app.jinja_env.globals.update(
         concept_pictures_v1040=lambda topic: by_topic.get(topic, []),
         map_pictures_v1040=lambda topic: by_map.get(topic, []),
-        staging_pictures_v1040=lambda slug: by_staging.get(slug, []),
+        staging_pictures_v1040=lambda slug, where: by_staging.get(f"{slug}|{where}", []),
         picture_groups_v1040=groups,
         picture_total_v1040=len(pictures),
     )

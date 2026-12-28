@@ -1,5 +1,6 @@
 SITE = {
     "slug": "hypopharynx",
+    "topics": ["Hypopharyngeal Cancer"],
     "name": "Hypopharynx",
     "group": "Larynx & hypopharynx",
     "order": 20,

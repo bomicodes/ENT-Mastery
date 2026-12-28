@@ -1,5 +1,6 @@
 SITE = {
     "slug": "mucosal-melanoma",
+    "topics": ["Mucosal Melanoma of the Head and Neck"],
     "name": "Mucosal Melanoma of the Head & Neck",
     "group": "Sinonasal & skull base",
     "order": 30,

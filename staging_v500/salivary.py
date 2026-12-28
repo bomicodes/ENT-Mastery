@@ -1,5 +1,6 @@
 SITE = {
     "slug": "salivary",
+    "topics": ["Salivary Gland Malignancy"],
     "name": "Salivary Glands (Major and Minor)",
     "group": "Salivary & thyroid",
     "order": 100,

@@ -1,5 +1,6 @@
 SITE = {
     "slug": "cutaneous-scc",
+    "topics": ["Cutaneous Squamous Cell Carcinoma of the Head & Neck"],
     "name": "Cutaneous Carcinoma of the Head and Neck (cSCC)",
     "group": "Skin",
     "order": 200,

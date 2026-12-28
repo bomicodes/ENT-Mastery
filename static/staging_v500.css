@@ -89,3 +89,5 @@
 /* v105: keep category labels (pN1a, Stage III) in one piece; longer ones wrap at spaces */
 .stg-table .stg-cat{overflow-wrap:normal;word-break:keep-all;hyphens:none;min-width:46px;white-space:normal}
 .stg-page .pic-v1040{margin-bottom:16px}
+.stg-pics .pic-v1040{margin:0 0 12px}
+#algorithm .stg-pics{max-width:700px}

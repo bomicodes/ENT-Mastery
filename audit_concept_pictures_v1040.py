@@ -34,12 +34,13 @@ for p in pics:
         assert f"pictures/{p['slug']}.webp" in bodies[t], (p["slug"], t, bodies[t][:80])
 for p in pics:
     for t in p.get("staging", []):
-        assert f"pictures/{p['slug']}.webp" in client.get(f"/staging/{t}").get_data(as_text=True), (p["slug"], t)
+        assert f"pictures/{p['slug']}.webp" in client.get(f"/staging/{t.split('|')[0]}").get_data(as_text=True), (p["slug"], t)
 r = client.get("/anatomy")
 html = r.get_data(as_text=True)
 assert r.status_code == 200
 for p in pics:
     assert f"pictures/{p['slug']}_t.webp" in html, p["slug"]
+slots = sum(len(p.get("staging", [])) for p in pics)
 or_page = client.get("/case-tomorrow").get_data(as_text=True)
 assert "static/pictures/" not in or_page, "pictures must not appear on OR cards"
-print(f"PASS: {len(pics)} pictures on {len(bodies)} topic pages and in the atlas")
+print(f"PASS: {len(pics)} pictures on {len(bodies)} topic pages and in the atlas; {slots} staging-page placements")

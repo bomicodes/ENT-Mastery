@@ -1,5 +1,6 @@
 SITE = {
     "slug": "cutaneous-melanoma",
+    "topics": ["Cutaneous Melanoma of the Head & Neck"],
     "name": "Cutaneous Melanoma (Head and Neck)",
     "group": "Skin",
     "order": 220,

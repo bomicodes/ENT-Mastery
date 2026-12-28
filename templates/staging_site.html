@@ -1,13 +1,15 @@
 {% extends "base.html" %}{% block content %}
 <link rel="stylesheet" href="{{ url_for('static', filename='staging_v500.css', v=ASSET_V) }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='pictures_v1040.css', v=ASSET_V) }}">
 {% macro table(rows, head1, head2) %}
 <table class="stg-table">
   <thead><tr><th>{{head1}}</th><th>{{head2}}</th></tr></thead>
-  <tbody>{% for r in rows %}<tr><td class="stg-cat">{{r[0]}}</td><td class="stg-def"><span>{{r[1]}}</span></td></tr>{% endfor %}</tbody>
+  <tbody>{% for r in rows %}<tr><td class="stg-cat">{{r[0]|replace('Stage ', 'Stage ')}}</td><td class="stg-def"><span>{{r[1]}}</span></td></tr>{% endfor %}</tbody>
 </table>
 {% endmacro %}
+{% macro shots(where) %}{% set pics = staging_pictures_v1040(s.slug, where) if staging_pictures_v1040 is defined else [] %}{% if pics %}<div class="stg-pics">{% include "_pictures_v1040.html" %}</div>{% endif %}{% endmacro %}
 {% macro nodes_and_groups(x) %}
-      <div><h3>N: regional nodes{% if x.n_pathologic %} (clinical){% endif %}</h3>{{ table(x.n_clinical, 'N', 'Definition') }}</div>
+      <div><h3>N: regional nodes{% if x.n_pathologic %} (clinical){% endif %}</h3>{{ table(x.n_clinical, 'N', 'Definition') }}</div>{{ shots('N:' ~ x.key) }}
       {% if x.n_pathologic %}<div><h3>N: regional nodes (pathologic)</h3>{{ table(x.n_pathologic, 'pN', 'Definition') }}</div>{% endif %}
       {% if x.stage_groups %}<div><h3>Stage groups{% if x.stage_groups_pathologic %} (clinical){% endif %}</h3>{{ table(x.stage_groups, 'Stage', 'T N M') }}</div>{% endif %}
       {% if x.stage_groups_pathologic %}<div><h3>Stage groups (pathologic)</h3>{{ table(x.stage_groups_pathologic, 'Stage', 'T N M') }}</div>{% endif %}
@@ -35,7 +37,6 @@
   <section class="stg-box" id="choose"><h2>Which table do I use?</h2>
     <table class="stg-table stg-choose"><tbody>{% for r in s.choose %}<tr><td class="stg-cat">{{r[0]}}</td><td>{{r[1]}}</td></tr>{% endfor %}</tbody></table></section>
   {% endif %}
-  {% set pics = staging_pictures_v1040(s.slug) if staging_pictures_v1040 is defined else [] %}{% if pics %}<link rel="stylesheet" href="{{ url_for('static', filename='pictures_v1040.css', v=ASSET_V) }}">{% include "_pictures_v1040.html" %}{% endif %}
 
   {% if s.whats_new %}
   <section class="stg-box stg-new"><h2>What's new in this edition</h2><ul>{% for w in s.whats_new %}<li>{{w}}</li>{% endfor %}</ul></section>
@@ -61,9 +62,9 @@
     <div class="stg-tables"><div><h3>M: distant metastasis (same in both)</h3>{{ table(s.m, 'M', 'Definition') }}</div></div>
     {% else %}
     <div class="stg-tables">
-      <div><h3>T: primary tumor</h3>{{ table(s.t, 'T', 'Definition') }}</div>
-      {% for extra in s.t_extra or [] %}<div><h3>{{ extra.heading or ('T: ' ~ extra.title) }}</h3>{{ table(extra.rows, extra.col or 'T', 'Definition') }}</div>{% endfor %}
-      <div><h3>N: regional nodes{% if s.n_pathologic %} (clinical){% endif %}</h3>{{ table(s.n_clinical, 'N', 'Definition') }}</div>
+      <div><h3>T: primary tumor</h3>{{ table(s.t, 'T', 'Definition') }}</div>{{ shots('T') }}
+      {% for extra in s.t_extra or [] %}<div><h3>{{ extra.heading or ('T: ' ~ extra.title) }}</h3>{{ table(extra.rows, extra.col or 'T', 'Definition') }}</div>{{ shots(extra.title) }}{% endfor %}
+      <div><h3>N: regional nodes{% if s.n_pathologic %} (clinical){% endif %}</h3>{{ table(s.n_clinical, 'N', 'Definition') }}</div>{{ shots('N') }}
       {% if s.n_pathologic %}<div><h3>N: regional nodes (pathologic)</h3>{{ table(s.n_pathologic, 'pN', 'Definition') }}</div>{% endif %}
       <div><h3>M: distant metastasis</h3>{{ table(s.m, 'M', 'Definition') }}</div>
       {% if s.stage_groups %}<div><h3>Stage groups{% if s.stage_groups_pathologic %} (clinical){% endif %}</h3>{{ table(s.stage_groups, 'Stage', 'T N M') }}</div>{% endif %}
@@ -77,6 +78,7 @@
   {% endif %}
 
   <section class="stg-box" id="algorithm"><h2>Treatment algorithm</h2>
+    {{ shots('treatment') }}
     <ol class="stg-flow">{% for a in s.algorithm %}
       <li><span class="stg-step">{{a.stage}}</span><p class="stg-tx">{{a.treatment}}</p>{% for b in a.by_system or [] %}<p class="stg-notes"><b>{{b[0]}}:</b> {{b[1]}}</p>{% endfor %}{% if a.notes %}<p class="stg-notes">{{a.notes}}</p>{% endif %}</li>{% endfor %}
     </ol>

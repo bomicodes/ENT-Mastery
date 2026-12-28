@@ -1,5 +1,6 @@
 SITE = {
     "slug": "neck-nodes",
+    "topics": ["Neck Management by Primary Site"],
     "name": "Neck Nodes: N Systems Compared",
     "group": "Neck",
     "order": 10,
