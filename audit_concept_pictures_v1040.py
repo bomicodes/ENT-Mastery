@@ -11,7 +11,7 @@ maps = {x["topic"] for x in data.ANATOMY_ATLAS_V97}
 pics = load_pictures()
 assert len({p["slug"] for p in pics}) == len(pics), "duplicate slug"
 for p in pics:
-    assert p["topics"], p["slug"]
+    assert p["topics"] or p.get("staging"), p["slug"]
     for t in p["topics"]:
         assert t in topics, (p["slug"], t)
     for t in p["maps"]:
@@ -32,6 +32,9 @@ for p in pics:
             r = client.get(f"/concept?domain={quote(topics[t])}&topic={quote(t)}")
             bodies[t] = r.get_data(as_text=True) if r.status_code == 200 else f"HTTP {r.status_code}"
         assert f"pictures/{p['slug']}.webp" in bodies[t], (p["slug"], t, bodies[t][:80])
+for p in pics:
+    for t in p.get("staging", []):
+        assert f"pictures/{p['slug']}.webp" in client.get(f"/staging/{t}").get_data(as_text=True), (p["slug"], t)
 r = client.get("/anatomy")
 html = r.get_data(as_text=True)
 assert r.status_code == 200

@@ -13,6 +13,7 @@
   <a class="primary" href="/daily-adaptive?topic={{concept_id|urlencode}}">Learn it in Daily Path →</a>
   <a href="/clinical-challenges?topic={{topic|urlencode}}">Practice questions ({{question_total}})</a>
   {% for op in related_or %}<a class="or" href="/case-tomorrow?q={{ op.title|urlencode }}">OR: {{op.title}}</a>{% endfor %}
+  {% set stg = staging_for_topic_v105(topic) if staging_for_topic_v105 is defined else none %}{% if stg %}<a href="/staging/{{stg.slug}}">H&amp;N Staging: {{stg.name}}</a>{% endif %}
   <a href="/curriculum/depth">Browse Deep Curriculum</a>
 </div>
 

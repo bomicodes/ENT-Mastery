@@ -1107,5 +1107,22 @@
   "w": 1400,
   "h": 1913,
   "v": "be836f37"
+ },
+ {
+  "slug": "oropharynx-nodes",
+  "title": "Oropharynx cancer: clinical nodes",
+  "alt": "Oropharynx cancer: clinical nodes: HPV-associated disease, AJCC version 9. Key point: Clear extranodal extension moves the nodes up one step: cN1 becomes cN2, and cN2 becomes cN3.",
+  "region": "Head and neck",
+  "topics": [],
+  "maps": [
+   "Neck Levels / Fascial Compartments"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 1488,
+  "v": "c462905f",
+  "staging": [
+   "oropharynx"
+  ]
  }
 ]
