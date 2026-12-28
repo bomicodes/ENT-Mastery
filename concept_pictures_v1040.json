@@ -940,5 +940,172 @@
   "w": 1400,
   "h": 1848,
   "v": "1a90fc3f"
+ },
+ {
+  "slug": "tympanoplasty-grafts",
+  "title": "Tympanoplasty: underlay and overlay",
+  "alt": "Tympanoplasty: underlay and overlay: Which side of the drum the graft goes on. Key point: Pooled closure is about 87% either way. Choose by the size and place of the hole, and your own experience.",
+  "region": "Ear",
+  "topics": [
+   "Tympanic Membrane Perforation"
+  ],
+  "maps": [
+   "Middle Ear / Ossicular Anatomy"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1577,
+  "v": "ba144e6a"
+ },
+ {
+  "slug": "cholesteatoma-spread",
+  "title": "How cholesteatoma spreads",
+  "alt": "How cholesteatoma spreads: Follow the ossicles and folds. Key point: The sinus tympani lies deep to the facial nerve, out of direct view. Check it with an angled endoscope.",
+  "region": "Ear",
+  "topics": [
+   "Chronic Otitis Media / Cholesteatoma"
+  ],
+  "maps": [
+   "Middle Ear / Ossicular Anatomy"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1885,
+  "v": "2c1114c3"
+ },
+ {
+  "slug": "stapedotomy",
+  "title": "Stapedotomy for otosclerosis",
+  "alt": "Stapedotomy for otosclerosis: Bypass the fixed footplate with a piston. Key point: The order varies. Some surgeons set the piston before they remove the arch, while the incus is still steady.",
+  "region": "Ear",
+  "topics": [
+   "Otosclerosis / Stapes Fixation"
+  ],
+  "maps": [
+   "Middle Ear / Ossicular Anatomy"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1972,
+  "v": "f54483e5"
+ },
+ {
+  "slug": "tonsil-blood-supply",
+  "title": "Blood supply of the tonsil",
+  "alt": "Blood supply of the tonsil: Five feeders, one parent artery. Key point: All five come from the external carotid. The largest enters the lower pole from the facial artery.",
+  "region": "Head and neck",
+  "topics": [
+   "Post-Tonsillectomy Hemorrhage",
+   "Pediatric OSA / Adenotonsillar Disease",
+   "Recurrent Tonsillitis Decision-Making"
+  ],
+  "maps": [
+   "External Carotid Artery Branches / Major Hemorrhage Anatomy"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2096,
+  "v": "c044e1a3"
+ },
+ {
+  "slug": "nasal-valve",
+  "title": "Nasal valve",
+  "alt": "Nasal valve: Two places where the side wall caves in. Key point: Look at the valve before you book a septoplasty. A missed valve is a common reason the nose still feels blocked.",
+  "region": "Face and trauma",
+  "topics": [
+   "Functional Nasal Obstruction",
+   "Rhinoplasty Graft Selection"
+  ],
+  "maps": [
+   "Nasal Support / Valve Anatomy"
+  ],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2466,
+  "v": "90efc865"
+ },
+ {
+  "slug": "lower-lid-approaches",
+  "title": "Lower lid approaches to the orbit",
+  "alt": "Lower lid approaches to the orbit: Two through the skin, two through the conjunctiva. Key point: Transconjunctival (TC) can go either way. Preseptal keeps the fat back. Postseptal is the shorter, direct route.",
+  "region": "Face and trauma",
+  "topics": [
+   "ZMC / Orbital Trauma",
+   "Blepharoplasty / Eyelid Malposition (Ptosis, Ectropion, Entropion)"
+  ],
+  "maps": [
+   "Orbit — Compartments / Canthi / Lacrimal System"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 2034,
+  "v": "6c77dedd"
+ },
+ {
+  "slug": "lip-reconstruction",
+  "title": "Lip reconstruction",
+  "alt": "Lip reconstruction: Choose by how much lip is gone. Key point: Cross-lip flaps are cut half as wide as the defect, so both lips end up shorter by the same amount.",
+  "region": "Face and trauma",
+  "topics": [
+   "Lip Cancer",
+   "Reconstruction Selection After Head & Neck Ablation"
+  ],
+  "maps": [],
+  "bp3d": true,
+  "w": 1400,
+  "h": 2320,
+  "v": "4bfeca43"
+ },
+ {
+  "slug": "tongue-cancer-t-stage",
+  "title": "Oral tongue cancer: T stage",
+  "alt": "Oral tongue cancer: T stage: Size and depth together (AJCC 8, corrected). Key point: Measure depth from the normal surface beside the tumor, not from the top of the lump. Tongue muscle is not T4.",
+  "region": "Head and neck",
+  "topics": [
+   "Oral Tongue SCC",
+   "Sentinel Lymph Node Biopsy in Oral Cavity Cancer"
+  ],
+  "maps": [
+   "Oral Tongue / Floor of Mouth"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 2532,
+  "v": "28af9b27"
+ },
+ {
+  "slug": "sialendoscopy",
+  "title": "Sialendoscopy",
+  "alt": "Sialendoscopy: Clear the duct and keep the gland. Key point: Do not scope an acutely infected gland. Settle the infection first. The duct tears easily.",
+  "region": "Thyroid, parathyroid and salivary",
+  "topics": [
+   "Sialolithiasis",
+   "Acute Sialadenitis / Sjögren"
+  ],
+  "maps": [
+   "Submandibular Triangle / Floor of Mouth"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1937,
+  "v": "15d6acf7"
+ },
+ {
+  "slug": "infant-vs-adult-airway",
+  "title": "Infant and adult airways",
+  "alt": "Infant and adult airways: Why a baby’s airway fails sooner. Key point: For boards: the cricoid is narrowest in children, the glottis in adults. The cricoid is a ring that cannot stretch.",
+  "region": "Pediatric",
+  "topics": [
+   "Pediatric Stridor Evaluation and Bacterial Tracheitis",
+   "Pediatric Airway Foreign Body",
+   "ENT Perioperative Anesthesia / Difficult Airway Planning"
+  ],
+  "maps": [
+   "Pediatric Laryngotracheal Airway"
+  ],
+  "bp3d": false,
+  "w": 1400,
+  "h": 1913,
+  "v": "be836f37"
  }
 ]
