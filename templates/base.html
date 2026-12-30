@@ -54,8 +54,10 @@
     {% if current_user %}<a href="/account/pin">◈ <span>Change PIN</span></a>{% endif %}
     <a href="/account/reset">↺ <span>Reset progress</span></a>
     <a href="/attending">↗ <span>Attending / Chief</span></a>
+    {% if current_user and current_user.is_chief %}<a href="/roster">☷ <span>Program Roster</span></a>{% endif %}
     <a href="/mistakes">↻ <span>Mistakes</span></a>
     <a href="/evidence">◫ <span>Evidence & Sources</span></a>
+    {% if current_user %}<a href="/logout">⎋ <span>Sign out</span></a>{% endif %}
   </nav>
 </aside>
 
