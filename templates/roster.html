@@ -29,6 +29,27 @@
 </form>
 </section>
 
+<style>
+.roster-manage-hint{display:none}
+/* Phones: one card per person, so Manage (reset PIN, role) is never off-screen. */
+@media(max-width:760px){
+  .roster-table-card{overflow:visible;padding:0;background:none;border:0;box-shadow:none}
+  .roster-table{min-width:0;display:block;margin-top:0}
+  .roster-table thead{display:none}
+  .roster-table tbody{display:grid;gap:14px}
+  .roster-table tr{display:block;padding:14px 16px;background:#fff;border:1px solid var(--line);border-radius:14px}
+  .roster-table td{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:7px 0;border:0;font-size:14px}
+  .roster-table td[data-label]::before{content:attr(data-label);color:var(--muted);margin-right:auto}
+  .roster-table .roster-name-cell{font-size:17px}
+  .roster-table .roster-manage-cell{display:block;margin-top:8px;padding:0}
+  .roster-manage-cell details summary{min-height:44px;display:flex;align-items:center;justify-content:center;border:1px solid var(--teal);border-radius:10px;color:var(--teal);font-size:15px}
+  .roster-manage-hint{display:inline}
+  .roster-inline-form{margin-top:14px;flex-wrap:nowrap}
+  .roster-inline-form label{flex:1;min-width:0;font-size:13px}
+  .roster-inline-form input,.roster-inline-form select{width:100%;min-width:0;height:44px;font-size:16px}
+  .roster-inline-form button{flex:0 0 104px;min-height:44px}
+}
+</style>
 {% if not roster %}
 <div class="card roster-empty">No resident accounts yet. Add the first one above &mdash; they'll appear here automatically once they've used the site.</div>
 {% else %}
@@ -49,15 +70,15 @@
   <tbody>
     {% for r in roster %}
     <tr>
-      <td><b>{{r.name}}</b></td>
-      <td><small class="muted">{{r.role|capitalize}}</small></td>
-      <td><span class="roster-mastery-bar"><span class="roster-mastery-fill" style="width:{{r.mastery}}%"></span></span>{{r.mastery}}%</td>
-      <td>{{r.coverage}}%</td>
-      <td>{{r.concepts}}</td>
-      <td>{{r.attempts}}</td>
-      <td>{{r.due}}</td>
+      <td class="roster-name-cell"><b>{{r.name}}</b></td>
+      <td data-label="Role"><small class="muted">{{r.role|capitalize}}</small></td>
+      <td data-label="Mastery"><span class="roster-mastery-bar"><span class="roster-mastery-fill" style="width:{{r.mastery}}%"></span></span>{{r.mastery}}%</td>
+      <td data-label="Coverage">{{r.coverage}}%</td>
+      <td data-label="Concepts touched">{{r.concepts}}</td>
+      <td data-label="Attempts">{{r.attempts}}</td>
+      <td data-label="Due today">{{r.due}}</td>
       <td class="roster-manage-cell">
-        <details><summary>Manage</summary>
+        <details><summary>Manage<span class="roster-manage-hint">: reset PIN or change role</span></summary>
           <form method="post" action="{{ url_for('roster_reset_pin_v550') }}" class="roster-inline-form">
             <input type="hidden" name="user_id" value="{{r.id}}">
             <label>New PIN <input name="pin" type="password" inputmode="numeric" pattern="[0-9]{4,8}" minlength="4" maxlength="8" autocomplete="new-password" placeholder="4–8 digits" required></label>
