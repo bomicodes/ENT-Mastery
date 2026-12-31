@@ -1,5 +1,6 @@
 SITE = {
     "slug": "nasopharynx",
+    "topics": ["Nasopharyngeal Carcinoma"],
     "name": "Nasopharynx",
     "group": "Sinonasal & skull base",
     "order": 10,

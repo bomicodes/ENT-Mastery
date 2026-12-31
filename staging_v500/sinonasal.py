@@ -1,5 +1,6 @@
 SITE = {
     "slug": "sinonasal",
+    "topics": ["Sinonasal Malignancy", "Sinonasal Malignancies"],
     "name": "Nasal Cavity & Paranasal Sinuses",
     "group": "Sinonasal & skull base",
     "order": 20,

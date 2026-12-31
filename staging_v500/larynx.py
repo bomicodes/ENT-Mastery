@@ -1,5 +1,6 @@
 SITE = {
     "slug": "larynx",
+    "topics": ["Glottic Cancer", "Supraglottic Cancer", "Subglottic Cancer", "Laryngeal SCC", "Laryngeal Preservation Decision"],
     "name": "Larynx",
     "group": "Larynx & hypopharynx",
     "order": 10,

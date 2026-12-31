@@ -1,0 +1,12 @@
+{# Labeled pictures. Expects `pics` (list). The first one opens; extra ones start closed. #}
+{% for p in pics %}
+<details class="card pic-v1040" {% if loop.first %}open{% endif %}>
+  <summary><span>Picture</span><b>{{p.title}}</b></summary>
+  <figure>
+    <a href="{{ url_for('static', filename='pictures/' ~ p.slug ~ '.webp', v=p.v) }}" target="_blank" rel="noopener" title="Open full size">
+      <img src="{{ url_for('static', filename='pictures/' ~ p.slug ~ '.webp', v=p.v) }}" width="{{p.w}}" height="{{p.h}}" alt="{{p.alt}}" loading="lazy" decoding="async">
+    </a>
+    <figcaption>Tap the picture for full size.{% if p.bp3d %} 3D anatomy adapted from <a href="https://lifesciencedb.jp/bp3d/" target="_blank" rel="noopener">BodyParts3D</a>, © DBCLS. Shared under <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/" target="_blank" rel="noopener">CC BY-SA 2.1 JP</a>.{% endif %}</figcaption>
+  </figure>
+</details>
+{% endfor %}

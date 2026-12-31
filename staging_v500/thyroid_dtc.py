@@ -1,5 +1,6 @@
 SITE = {
     "slug": "thyroid-differentiated",
+    "topics": ["Differentiated Thyroid Cancer"],
     "name": "Thyroid: Differentiated Carcinoma",
     "group": "Salivary & thyroid",
     "order": 110,

@@ -111,6 +111,10 @@ from search_group_v690 import install_search_group_v690
 SEARCH_GROUP_V690 = install_search_group_v690(app, production.runtime_entry.app_mod)
 from teachback_v810 import install_teachback_v810
 install_teachback_v810(app)
+from concept_pictures_v1040 import install_concept_pictures_v1040
+CONCEPT_PICTURES_V1040 = install_concept_pictures_v1040(production.runtime_entry.data, production.runtime_entry.app_mod, app)
+from staging_dedupe_v105 import install_staging_dedupe_v105
+STAGING_DEDUPE_V105 = install_staging_dedupe_v105(production.runtime_entry.app_mod)
 from search_rank_v700 import install_search_rank_v700
 SEARCH_RANK_V700 = install_search_rank_v700(production.runtime_entry.app_mod)
 LEARNING_PATH_V470 = install_learning_path_v470(

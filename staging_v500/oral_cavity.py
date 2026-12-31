@@ -1,5 +1,6 @@
 SITE = {
     "slug": "oral-cavity",
+    "topics": ["Oral Tongue SCC", "Sentinel Lymph Node Biopsy in Oral Cavity Cancer", "Lip Cancer", "Floor of Mouth SCC", "Buccal, Alveolar Ridge, Retromolar Trigone and Hard Palate Cancer"],
     "name": "Oral Cavity",
     "group": "Mucosal sites",
     "order": 10,

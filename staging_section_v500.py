@@ -3,6 +3,9 @@
 
 Site content lives in ``staging_v500/<site>.py`` as one ``SITE`` dict per file. Routes:
 ``/staging`` (index grouped by region) and ``/staging/<slug>`` (one site).
+
+v105: a site may hold several staging ``systems`` on one page (oropharynx). Old slugs listed in
+``aliases`` redirect to it, and ``topics`` puts a link to it on those topic pages.
 """
 import importlib
 import pkgutil
@@ -35,9 +38,12 @@ def load_sites():
 
 
 def install_staging_v500(data, app):
-    from flask import render_template, abort
+    from flask import render_template, abort, redirect
     sites, rejected = load_sites()
     by_slug = {s["slug"]: s for s in sites}
+    aliases = {a: s["slug"] for s in sites for a in s.get("aliases", [])}
+    by_topic = {t: s for s in sites for t in s.get("topics", [])}
+    app.jinja_env.globals["staging_for_topic_v105"] = by_topic.get
 
     def grouped():
         out = []
@@ -52,6 +58,8 @@ def install_staging_v500(data, app):
         return render_template("staging_index.html", groups=grouped(), site_count=len(sites), drill_count=drills)
 
     def staging_site(slug):
+        if slug in aliases:
+            return redirect("/staging/" + aliases[slug], code=301)
         site = by_slug.get(slug)
         if site is None:
             abort(404)

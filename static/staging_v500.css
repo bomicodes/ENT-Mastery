@@ -74,3 +74,20 @@
   .stg-tables{grid-template-columns:1fr}
   .stg-head,.stg-box,.stg-hero{padding:16px}
 }
+/* v105: two staging systems on one page */
+.stg-h3{margin:0 0 8px;font-size:15px}
+.stg-choose .stg-cat{white-space:normal;width:26%}
+.stg-same{font-style:normal;font-size:11px;font-weight:700;color:#5f7372;white-space:nowrap}
+.stg-tabs{display:flex;gap:8px;margin:22px 0 14px}
+.stg-tabs button{flex:1;min-height:44px;font:inherit;font-size:14px;font-weight:700;border:1.5px solid #cfe3e0;border-radius:10px;background:#fff;color:#08756d;cursor:pointer}
+.stg-tabs button[aria-pressed=true]{background:#08756d;border-color:#08756d;color:#fff}
+.stg-system{margin-bottom:20px}
+.stg-system.off{display:none}
+.stg-tables>div{min-width:0}
+@media print{.stg-tabs{display:none}.stg-system.off{display:block}}
+@media (max-width:560px){.stg-compare td,.stg-compare th{padding:7px 5px;font-size:13px}.stg-compare .stg-cat{white-space:normal}}
+/* v105: keep category labels (pN1a, Stage III) in one piece; longer ones wrap at spaces */
+.stg-table .stg-cat{overflow-wrap:normal;word-break:keep-all;hyphens:none;min-width:46px;white-space:normal}
+.stg-page .pic-v1040{margin-bottom:16px}
+.stg-pics .pic-v1040{margin:0 0 12px}
+#algorithm .stg-pics{max-width:700px}

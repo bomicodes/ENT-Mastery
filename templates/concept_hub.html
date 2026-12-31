@@ -13,8 +13,11 @@
   <a class="primary" href="/daily-adaptive?topic={{concept_id|urlencode}}">Learn it in Daily Path →</a>
   <a href="/clinical-challenges?topic={{topic|urlencode}}">Practice questions ({{question_total}})</a>
   {% for op in related_or %}<a class="or" href="/case-tomorrow?q={{ op.title|urlencode }}">OR: {{op.title}}</a>{% endfor %}
+  {% set stg = staging_for_topic_v105(topic) if staging_for_topic_v105 is defined else none %}{% if stg %}<a href="/staging/{{stg.slug}}">H&amp;N Staging: {{stg.name}}</a>{% endif %}
   <a href="/curriculum/depth">Browse Deep Curriculum</a>
 </div>
+
+{% set pics = concept_pictures_v1040(topic) if concept_pictures_v1040 is defined else [] %}{% if pics %}<link rel="stylesheet" href="{{ url_for('static', filename='pictures_v1040.css', v=ASSET_V) }}">{% include "_pictures_v1040.html" %}{% endif %}
 
 {% if prerequisites %}
 <div class="card concept-prereqs"><b>Learn first</b>{% for p in prerequisites %}<a href="/concept?domain={{domain|urlencode}}&topic={{p|urlencode}}">{{p}}</a>{% endfor %}</div>
